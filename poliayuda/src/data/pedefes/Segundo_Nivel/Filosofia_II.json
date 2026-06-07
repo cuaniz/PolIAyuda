@@ -1,0 +1,56 @@
+{
+  "topics": [
+    {
+      "nombre": "Formas del pensamiento: Concepto, Juicio y Raciocinio",
+      "contenido_local": "Las formas básicas del pensamiento son tres: el concepto, que es la representación mental de un objeto; el juicio, que es la afirmación o negación de una relación entre conceptos; y el raciocinio, que es el proceso de obtener un nuevo conocimiento (conclusión) a partir de otros conocimientos previos (premisas).",
+      "ejemplo_local": "1. Concepto: 'Estudiante'. 2. Juicio: 'El estudiante estudia'. 3. Raciocinio: 'Todos los estudiantes estudian; Juan es estudiante; por lo tanto, Juan estudia'.",
+      "errores_comunes": "Confundir un concepto (una idea aislada) con un juicio (una afirmación), o intentar sacar conclusiones (raciocinio) sin premisas claras.",
+      "guia_emergencia": "Concepto es qué es algo, Juicio es qué dices de ese algo, y Raciocinio es usar lo que sabes para descubrir algo nuevo."
+    },
+    {
+      "nombre": "Lógica Proposicional y Tablas de Verdad",
+      "contenido_local": "La lógica proposicional estudia las proposiciones (enunciados que pueden ser verdaderos o falsos) y sus conectivas lógicas (y, o, si...entonces). Las tablas de verdad permiten evaluar la validez de un argumento analizando todas las combinaciones posibles de verdad o falsedad de sus componentes.",
+      "ejemplo_local": "Para evaluar 'p y q', la tabla indica que solo es verdadero si ambos son verdaderos. Si 'p' es verdad y 'q' es verdad, el resultado es verdad.",
+      "errores_comunes": "No identificar correctamente las conectivas lógicas (como confundir 'o' inclusivo con exclusivo) o no completar todas las filas de la tabla de verdad según el número de variables.",
+      "guia_emergencia": "Las tablas de verdad son como un mapa para saber cuándo una idea compuesta es verdadera basándote en sus partes."
+    },
+    {
+      "nombre": "Silogismos y leyes de la lógica",
+      "contenido_local": "El silogismo es una forma de razonamiento deductivo compuesto por tres juicios: dos premisas (mayor y menor) y una conclusión. Se basa en reglas de validez para determinar si la conclusión se sigue lógicamente de las premisas.",
+      "ejemplo_local": "Premisa mayor: Todo hombre es mortal. Premisa menor: Sócrates es hombre. Conclusión: Sócrates es mortal.",
+      "errores_comunes": "Cometer falacias lógicas, donde la conclusión parece correcta pero no se deriva realmente de las premisas, o violar las reglas de los términos (término medio, mayor, menor).",
+      "guia_emergencia": "Un silogismo es una cadena: si A es B, y C es A, entonces C es B."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la diferencia principal entre concepto, juicio y raciocinio?",
+      "respuesta_local": "El concepto es una idea, el juicio es una afirmación sobre esa idea y el raciocinio es el razonamiento que conecta varios juicios para obtener una conclusión.",
+      "respuesta_ia": "El concepto es la unidad básica (representación), el juicio es la unión de conceptos con una afirmación, y el raciocinio es la operación intelectual más compleja que utiliza juicios previos para derivar una nueva verdad lógica."
+    },
+    {
+      "pregunta": "En una tabla de verdad, ¿cuándo es verdadera una conjunción (p y q)?",
+      "respuesta_local": "La conjunción es verdadera solo cuando ambos componentes (p y q) son verdaderos al mismo tiempo.",
+      "respuesta_ia": "Según las reglas de la lógica proposicional, la conjunción solo arroja un valor de verdad positivo cuando la totalidad de sus elementos son verdaderos. Si alguno de ellos es falso, la conjunción completa se vuelve falsa."
+    },
+    {
+      "pregunta": "En un silogismo, ¿qué papel juega la premisa mayor y la menor?",
+      "respuesta_local": "La premisa mayor establece una regla general y la premisa menor aplica esa regla a un caso particular para llegar a una conclusión.",
+      "respuesta_ia": "La premisa mayor contiene el predicado de la conclusión, la premisa menor contiene el sujeto, y ambas están conectadas por el término medio, el cual permite la deducción lógica necesaria para validar el razonamiento."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 1
+    },
+    {
+      "question_index": 2,
+      "topic_index": 2
+    }
+  ]
+}

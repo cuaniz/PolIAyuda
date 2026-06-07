@@ -1,0 +1,43 @@
+name: CI
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - 'codex/**'
+
+jobs:
+  verify:
+    name: Verify Expo app
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: poliayuda
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: poliayuda/package-lock.json
+
+      - name: Install app dependencies
+        run: npm ci
+
+      - name: Install Azure Functions dependencies
+        run: npm ci
+        working-directory: poliayuda/azure-func
+
+      - name: Run checks
+        run: npm run check
+
+      - name: Build web export
+        run: npm run build:web

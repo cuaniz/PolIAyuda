@@ -1,0 +1,56 @@
+{
+  "topics": [
+    {
+      "nombre": "Funciones Exponenciales y Logarítmicas",
+      "contenido_local": "Las funciones exponenciales representan crecimientos o decaimientos rápidos, mientras que las funciones logarítmicas son su operación inversa. Se utilizan para modelar situaciones como tasas de interés, población o radioactividad.",
+      "ejemplo_local": "1. Identificar la base de la función exponencial (ej. 2^x). 2. Aplicar logaritmos para despejar la incógnita 'x'. 3. Resolver la ecuación resultante usando propiedades de los logaritmos.",
+      "errores_comunes": "Confundir las propiedades de los logaritmos (ej. intentar aplicar logaritmo a una suma) o no aplicar la misma operación en ambos lados de la ecuación.",
+      "guia_emergencia": "Si la variable está en el exponente, aplica logaritmo en ambos lados para 'bajarla' y poder despejarla."
+    },
+    {
+      "nombre": "Geometría Euclidiana",
+      "contenido_local": "Estudio de las figuras geométricas (puntos, rectas, planos, triángulos, polígonos, circunferencias) mediante el método axiomático, que parte de verdades fundamentales para demostrar teoremas.",
+      "ejemplo_local": "Para analizar un triángulo, identifica sus tres lados y ángulos. Aplica axiomas de congruencia para comparar su tamaño y forma con otras figuras.",
+      "errores_comunes": "Asumir propiedades de las figuras solo por la apariencia visual sin usar las definiciones o teoremas correspondientes.",
+      "guia_emergencia": "Dibuja la figura, marca los datos conocidos y busca el teorema o axioma que relacione esos elementos."
+    },
+    {
+      "nombre": "Trigonometría",
+      "contenido_local": "Estudio de las relaciones entre los ángulos y los lados de los triángulos rectángulos. Se basa en funciones como seno, coseno y tangente.",
+      "ejemplo_local": "Para hallar un lado faltante de un triángulo rectángulo, usa la función trigonométrica que relacione el lado conocido y el ángulo dado, como sen(theta) = opuesto/hipotenusa.",
+      "errores_comunes": "Olvidar cambiar el modo de la calculadora (radianes vs. grados) o confundir los nombres de los lados (cateto opuesto vs. adyacente) respecto al ángulo.",
+      "guia_emergencia": "Identifica qué lado buscas y qué lado tienes respecto al ángulo. SOH-CAH-TOA te dirá qué función usar."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cómo se despeja una variable 'x' cuando está en el exponente?",
+      "respuesta_local": "Debes aplicar logaritmos en ambos lados de la ecuación.",
+      "respuesta_ia": "Para despejar una variable en un exponente, se utiliza la propiedad de los logaritmos que permite bajar el exponente como un factor multiplicativo. Al aplicar logaritmo (en base natural o base 10) a ambos lados, la igualdad se mantiene y la variable se vuelve accesible para un despeje algebraico estándar."
+    },
+    {
+      "pregunta": "¿Qué diferencia existe entre un axioma y un teorema en geometría?",
+      "respuesta_local": "Un axioma es una verdad aceptada sin prueba; un teorema es una afirmación que debe ser demostrada mediante axiomas.",
+      "respuesta_ia": "El método axiomático se basa en axiomas, que son proposiciones evidentes aceptadas sin necesidad de demostración por ser la base del sistema. Por el contrario, un teorema es una proposición cuya veracidad se demuestra mediante una secuencia lógica a partir de los axiomas y otros teoremas ya probados."
+    },
+    {
+      "pregunta": "¿Qué relación existe entre los lados de un triángulo y sus funciones trigonométricas?",
+      "respuesta_local": "Las funciones trigonométricas son razones o divisiones entre dos lados del triángulo según el ángulo.",
+      "respuesta_ia": "En un triángulo rectángulo, las funciones trigonométricas (seno, coseno, tangente) definen la relación proporcional entre dos lados específicos en función de un ángulo agudo. Por ejemplo, el seno es la razón entre el cateto opuesto al ángulo y la hipotenusa."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 1
+    },
+    {
+      "question_index": 2,
+      "topic_index": 2
+    }
+  ]
+}

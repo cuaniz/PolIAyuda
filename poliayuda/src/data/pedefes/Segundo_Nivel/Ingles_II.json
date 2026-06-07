@@ -1,0 +1,87 @@
+{
+  "topics": [
+    {
+      "nombre": "Tiempo Presente Simple",
+      "contenido_local": "Se usa para describir actividades rutinarias, hábitos y hechos generales. Se conjuga añadiendo -s o -es en la tercera persona del singular (he, she, it).",
+      "ejemplo_local": "Rutina: I wake up at 7:00 AM every day. Tercera persona: She wakes up at 7:00 AM every day.",
+      "errores_comunes": "Olvidar agregar la -s en la tercera persona (she wake) o confundirlo con acciones que ocurren justo en este momento.",
+      "guia_emergencia": "Es para rutinas. Si hablas de él o ella, ¡ponle -s al verbo!"
+    },
+    {
+      "nombre": "Tiempo Presente Continuo",
+      "contenido_local": "Se utiliza para describir acciones que ocurren en el momento exacto de hablar o durante un lapso de tiempo actual. Se forma con el verbo to be (am/is/are) + verbo terminado en -ing.",
+      "ejemplo_local": "Acción actual: I am studying French this semester. He is writing an e-mail at the moment.",
+      "errores_comunes": "Olvidar el verbo auxiliar 'to be' (He writing) o no añadir la terminación -ing correctamente.",
+      "guia_emergencia": "Es para 'estar haciendo algo'. No olvides el 'am/is/are' antes del verbo con -ing."
+    },
+    {
+      "nombre": "Tiempo Pasado (Verbos Regulares)",
+      "contenido_local": "Se emplea para relatar hechos significativos ocurridos en el pasado. Los verbos regulares añaden la terminación -ed a su forma base.",
+      "ejemplo_local": "Acción pasada: I worked yesterday. She visited her grandmother last week.",
+      "errores_comunes": "Confundir la pronunciación de la terminación -ed o intentar aplicar la regla a verbos irregulares.",
+      "guia_emergencia": "Si el verbo es regular y pasó, agrégale -ed al final."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la diferencia principal entre el presente simple y el continuo según el programa?",
+      "respuesta_local": "El presente simple es para rutinas o hábitos; el presente continuo es para acciones que ocurren en este momento o periodos temporales actuales.",
+      "respuesta_ia": "El presente simple se enfoca en la frecuencia y hábitos (ej. actividades de fin de semana), mientras que el presente continuo se centra en la simultaneidad de la acción con el momento del habla o un lapso de tiempo en curso (ej. lo que se está haciendo en este semestre)."
+    },
+    {
+      "pregunta": "¿Cómo se conjuga un verbo regular en tiempo pasado?",
+      "respuesta_local": "Simplemente agregando la terminación -ed al verbo en su forma base.",
+      "respuesta_ia": "Para los verbos regulares en inglés, el tiempo pasado se construye añadiendo el sufijo -ed al verbo base. Esto permite relatar cronológicamente hechos significativos del pasado."
+    },
+    {
+      "pregunta": "¿Cómo se forma una oración en presente continuo?",
+      "respuesta_local": "Usando el verbo auxiliar 'to be' (am/is/are) más el verbo con terminación -ing.",
+      "respuesta_ia": "La estructura requiere el uso del verbo to be conjugado según el sujeto (I am, he/she/it is, you/we/they are) seguido del verbo principal con el sufijo -ing."
+    },
+    {
+      "pregunta": "¿Cuándo debo añadir -s a un verbo en presente simple?",
+      "respuesta_local": "Solo cuando el sujeto es la tercera persona del singular: he, she o it.",
+      "respuesta_ia": "La regla gramatical indica que en presente simple, al hablar de he (él), she (ella) o it (eso), el verbo debe modificarse añadiendo -s o -es para concordar con el sujeto."
+    },
+    {
+      "pregunta": "¿Qué indica el uso de 'at the moment' en una oración?",
+      "respuesta_local": "Indica que la acción ocurre en el presente continuo, es decir, en el momento exacto.",
+      "respuesta_ia": "La expresión 'at the moment' es un marcador temporal que requiere el uso del presente continuo, ya que señala que la acción sucede precisamente en el instante presente."
+    },
+    {
+      "pregunta": "Si quiero contar qué hice ayer, ¿qué tiempo verbal debo usar?",
+      "respuesta_local": "Debes usar el tiempo pasado con verbos regulares (añadiendo -ed) o el verbo 'be' en pasado.",
+      "respuesta_ia": "Para relatar hechos sucedidos, el programa especifica utilizar el tiempo pasado, incluyendo el pasado del verbo be y los verbos regulares terminados en -ed para describir hechos cronológicos."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 0,
+      "topic_index": 1
+    },
+    {
+      "question_index": 1,
+      "topic_index": 2
+    },
+    {
+      "question_index": 2,
+      "topic_index": 1
+    },
+    {
+      "question_index": 3,
+      "topic_index": 0
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 2
+    }
+  ]
+}

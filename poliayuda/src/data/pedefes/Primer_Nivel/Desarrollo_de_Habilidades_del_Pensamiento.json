@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "El Acto Mental y sus Fases",
+      "contenido_local": "El acto mental es el proceso mediante el cual una persona percibe, procesa y responde a la información de su entorno. Se divide en tres etapas consecutivas: 1) Input (Entrada): Recopilación de datos a través de los sentidos de forma clara y precisa. 2) Procesamiento (Elaboración): Organización, comparación y análisis de la información para formular una solución. 3) Output (Salida): Expresión o entrega del resultado o respuesta final.",
+      "ejemplo_local": "Al resolver un acertijo: 1) Input: Lees detenidamente el enunciado identificando las pistas. 2) Procesamiento: Relacionas las pistas de forma lógica en tu mente para hallar la respuesta. 3) Output: Escribes o pronuncias la solución correcta.",
+      "errores_comunes": "Confundir la lectura rápida con una buena captación de información (falla en Input) o responder de forma impulsiva saltándose el análisis reflexivo (falla en Procesamiento).",
+      "guia_emergencia": "El acto mental es cómo tu cerebro trabaja con la información: entra información (Input), la cocinas y piensas (Procesamiento), y respondes (Output). ¡No te saltes pensar antes de actuar!"
+    },
+    {
+      "nombre": "Procesos y Habilidades Cognitivas",
+      "contenido_local": "Las habilidades cognitivas son operaciones que facilitan el aprendizaje y la resolución de problemas. Dos de las más básicas son: la Comparación, que consiste en examinar dos o más objetos o situaciones para identificar sus semejanzas y diferencias; y la Clasificación, que permite agrupar elementos en categorías específicas bajo un criterio común definido previamente.",
+      "ejemplo_local": "Organizar tus apuntes escolares: Primero, comparas los temas de cada hoja (cuáles son de números, cuáles de letras). Segundo, clasificas agrupándolos en carpetas etiquetadas como 'Matemáticas' o 'Literatura'.",
+      "errores_comunes": "Clasificar elementos sin haber establecido una regla o criterio fijo, lo que genera confusión, o comparar cosas fijándose solo en aspectos superficiales y no en los importantes.",
+      "guia_emergencia": "Comparar es buscar qué tienen en común y de diferente dos cosas. Clasificar es ordenarlas en cajones lógicos según esas características. Define siempre tu criterio de orden antes de empezar."
+    },
+    {
+      "nombre": "Creatividad y Expansión de Ideas",
+      "contenido_local": "La creatividad es la habilidad de proponer ideas novedosas, útiles y viables. Se compone de características como la fluidez (generar muchas ideas), flexibilidad (cambiar de perspectiva) y originalidad (ideas únicas). Los esquemas de Expansión de Ideas nos sirven para abrir el pensamiento y encontrar soluciones innovadoras más allá de las respuestas obvias.",
+      "ejemplo_local": "Tienes que organizar una kermés escolar: En lugar de la clásica venta de comida (idea común), usas la expansión de ideas y propones un torneo de videojuegos rápido o un área de cabina fotográfica temática para recaudar fondos de forma novedosa.",
+      "errores_comunes": "Autocensurarse o desechar ideas rápidamente por miedo a que parezcan tontas, lo que frena por completo el flujo de la creatividad (fluidez).",
+      "guia_emergencia": "La creatividad se entrena. Expande tu mente: genera muchas opciones (fluidez), cambia el chip para ver el problema desde otra perspectiva (flexibilidad) y atrévete a proponer algo diferente pero útil (originalidad)."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuáles son las tres fases del acto mental según el programa de estudios?",
+      "respuesta_local": "Las tres fases son: Entrada (Input), Procesamiento (Elaboración) y Salida (Output).",
+      "respuesta_ia": "El acto mental consta de tres fases fundamentales: 1) Entrada (Input), encargada de la percepción y recepción clara de la información del entorno; 2) Procesamiento (Elaboración), donde el cerebro organiza, relaciona y analiza los datos; y 3) Salida (Output), que consiste en la comunicación o ejecución de la respuesta elaborada."
+    },
+    {
+      "pregunta": "Si un estudiante no lee las instrucciones completas y reprueba el examen, ¿en qué fase del acto mental ocurrió el error?",
+      "respuesta_local": "Ocurrió en la fase de Entrada (Input), debido a una percepción deficiente de los datos.",
+      "respuesta_ia": "El error ocurre principalmente en la fase de Entrada (Input). Al no leer las instrucciones de manera sistemática y precisa, el estudiante ingresa datos incompletos o erróneos a su cerebro, lo que conduce inevitablemente a un procesamiento equivocado y a una respuesta final (Output) incorrecta."
+    },
+    {
+      "pregunta": "¿Cómo se aplica el acto mental al momento de cruzar una calle transitada?",
+      "respuesta_local": "Input: miras los autos. Procesamiento: calculas si alcanzas a pasar. Output: cruzas o te detienes.",
+      "respuesta_ia": "Se aplica en tres pasos: 1) Input: Captas con la vista y el oído la distancia de los autos y el color del semáforo. 2) Procesamiento: Tu cerebro calcula la velocidad de los carros y estima si es seguro cruzar. 3) Output: Tomas la decisión de cruzar la calle o esperar en la banqueta por seguridad."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre las habilidades de comparación y clasificación?",
+      "respuesta_local": "Comparar identifica parecidos y diferencias; clasificar agrupa los objetos en categorías lógicas.",
+      "respuesta_ia": "La comparación es el análisis para hallar semejanzas y diferencias entre elementos. La clasificación va un paso más allá, pues utiliza esas características detectadas como criterio para ordenar y agrupar los elementos en categorías o clases definidas."
+    },
+    {
+      "pregunta": "Al clasificar seres vivos en vertebrados e invertebrados, ¿qué regla primordial se debe seguir?",
+      "respuesta_local": "Se debe definir y respetar un único criterio de agrupación (la presencia o ausencia de columna vertebral).",
+      "respuesta_ia": "La regla primordial es establecer un criterio de clasificación claro y único (en este caso, poseer estructura ósea/columna vertebral) para que cada elemento pertenezca lógicamente a una sola categoría sin ambigüedades."
+    },
+    {
+      "pregunta": "¿Cómo aplicarías la comparación y clasificación para organizar los archivos digitales en tu computadora?",
+      "respuesta_local": "Comparas los archivos por fecha o tipo, y los clasificas guardándolos en carpetas por materia.",
+      "respuesta_ia": "Primero, comparas los archivos para identificar características en común (tipo de formato, materia a la que pertenecen, parcial). Luego, los clasificas creando carpetas específicas (como 'Álgebra', 'Historia', 'Tareas Pendientes') y mueves cada archivo a su sección correspondiente para tener un acceso rápido y ordenado."
+    },
+    {
+      "pregunta": "¿Qué significa tener 'flexibilidad' de pensamiento al resolver un problema?",
+      "respuesta_local": "Significa ser capaz de cambiar de opinión o buscar enfoques diferentes si tu primera idea no funciona.",
+      "respuesta_ia": "La flexibilidad es la habilidad mental para abandonar un camino que no da resultados y adoptar enfoques, perspectivas o categorías de solución completamente distintas, adaptándose con facilidad a los cambios del entorno para resolver un problema de forma exitosa."
+    },
+    {
+      "pregunta": "¿Cómo se diferencian la fluidez y la originalidad al generar ideas creativas?",
+      "respuesta_local": "La fluidez es la cantidad de ideas generadas; la originalidad es qué tan únicas y novedosas son.",
+      "respuesta_ia": "La fluidez hace referencia al volumen o cantidad de ideas que eres capaz de producir ante un reto sin juzgarlas al inicio. La originalidad se enfoca en la calidad y singularidad de la idea, seleccionando o creando aquellas que son poco comunes, novedosas y que rompen con lo establecido."
+    },
+    {
+      "pregunta": "Propón tres soluciones creativas y diferentes para disminuir el desperdicio de agua en tu escuela mediante la expansión de ideas.",
+      "respuesta_local": "1) Captar agua de lluvia para sanitarios, 2) Hacer un concurso de ahorro por salón, 3) Usar llaves automatizadas.",
+      "respuesta_ia": "Al expandir ideas proponemos tres enfoques distintos: 1) Enfoque ecológico: Instalar un sistema de captación pluvial en los techos de las aulas para regar áreas verdes. 2) Enfoque social/lúdico: Crear un reto intergrupal mensual con incentivos para el salón que registre menor consumo de agua. 3) Enfoque de ingeniería de bajo costo: Introducir botellas llenas de arena dentro de los tanques de los inodoros para reducir el volumen de agua de cada descarga."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

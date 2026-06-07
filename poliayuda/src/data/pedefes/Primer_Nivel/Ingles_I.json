@@ -1,0 +1,144 @@
+{
+  "topics": [
+    {
+      "nombre": "Expresiones de Cortesía y Saludos",
+      "contenido_local": "Uso de saludos, despedidas, títulos de cortesía (Mr, Mrs, Miss, Dr) y expresiones comunes en contextos tanto formales como informales.",
+      "ejemplo_local": "Paso 1: Identifica el nivel de formalidad (con un profesor es formal). Paso 2: Elige un saludo formal como 'Good morning'. Paso 3: Agrega el título y apellido del docente: 'Good morning, Mr. Gómez'. Paso 4: Para despedirte usa 'Goodbye' o 'Have a nice day'.",
+      "errores_comunes": "Utilizar 'Good night' para saludar a alguien en la noche en lugar de 'Good evening'. Confundir 'How do you do?' (mucho gusto) con 'How are you?' (¿cómo estás?).",
+      "guia_emergencia": "En corto: Usa 'Hi' y 'Bye' con amigos (informal). Usa 'Good morning/afternoon/evening' y 'Goodbye' con profesores o autoridades (formal). 'Good night' solo sirve para despedirte cuando ya te vas a dormir."
+    },
+    {
+      "nombre": "Información Personal y Verbo To Be",
+      "contenido_local": "Uso del verbo 'to be' (am, is, are) en presente simple para presentarse, decir la edad, el origen, domicilio, número de teléfono y ocupación.",
+      "ejemplo_local": "Paso 1: Di tu nombre usando 'My name is [nombre]'. Paso 2: Expresa tu edad con el verbo to be, no con have: 'I am 15 years old'. Paso 3: Indica tu procedencia o escuela: 'I am a student at CECyT'.",
+      "errores_comunes": "Traducir literalmente la edad usando el verbo 'have' (ej. 'I have 15 years' en lugar de 'I am 15 years old'). Olvidar conjugar el verbo 'be' según el pronombre de la persona (ej. decir 'They is' o 'He are').",
+      "guia_emergencia": "En corto: El verbo 'TO BE' significa ser o estar. Sus formas son: 'am' (para I), 'is' (para he, she, it) y 'are' (para we, you, they). Recuerda que la edad en inglés siempre se dice con el verbo TO BE."
+    },
+    {
+      "nombre": "Relaciones Familiares y Posesivos",
+      "contenido_local": "Vocabulario de los miembros de la familia y el uso del genitivo sajón ('s) y adjetivos posesivos (my, your, his, her) para indicar pertenencia o parentesco.",
+      "ejemplo_local": "Paso 1: Identifica al dueño o persona de referencia (ej. Maria). Paso 2: Agrega el apóstrofe y la s ('s) al final de su nombre: 'Maria's'. Paso 3: Agrega el familiar o pertenencia: 'Maria's brother'. Esto se traduce como 'el hermano de María'.",
+      "errores_comunes": "Traducir literalmente usando 'of' para relaciones familiares (ej. decir 'the brother of Maria' en lugar de 'Maria's brother'). Confundir los adjetivos posesivos de género masculino 'his' (su de él) con el femenino 'her' (su de ella).",
+      "guia_emergencia": "En corto: Para decir que algo le pertenece a alguien, pon primero al dueño, luego añade 's, y al final lo que posee: 'Juan's car'. Usa 'his' si el dueño es hombre, y 'her' si es mujer."
+    },
+    {
+      "nombre": "Vivienda, Preposiciones y 'There is / There are'",
+      "contenido_local": "Descripción de la casa, habitaciones, muebles y ubicación de objetos utilizando 'There is' (singular) y 'There are' (plural), junto con preposiciones de lugar.",
+      "ejemplo_local": "Paso 1: Observa si el objeto que quieres describir es uno o varios (ej. una cama = singular). Paso 2: Elige la forma correcta: 'There is a bed'. Paso 3: Agrega la preposición de lugar y la habitación: 'There is a bed in the bedroom'.",
+      "errores_comunes": "Usar 'There is' para objetos en plural (ej. decir 'There is two chairs' en lugar de 'There are two chairs'). Confundir preposiciones de lugar como 'in' (dentro de) y 'on' (sobre una superficie plana).",
+      "guia_emergencia": "En corto: Usa 'There is' para decir que hay una sola cosa, y 'There are' para decir que hay dos o más. Para la ubicación de las cosas: 'in' = adentro, 'on' = sobre, 'under' = abajo, 'next to' = a un lado."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la diferencia de uso entre 'Good evening' y 'Good night' al hablar con alguien por la noche?",
+      "respuesta_local": "'Good evening' se usa para saludar al llegar a un lugar en la noche, mientras que 'Good night' se usa exclusivamente para despedirse.",
+      "respuesta_ia": "En inglés, 'Good evening' funciona como un saludo formal que se utiliza a partir de las 6:00 PM cuando te encuentras con una persona. Por el contrario, 'Good night' no es un saludo; se emplea únicamente como despedida al retirarte de un lugar por la noche o antes de ir a dormir."
+    },
+    {
+      "pregunta": "Si estás en una reunión formal y te presentan a alguien que te dice 'How do you do?', ¿cuál es la respuesta correcta?",
+      "respuesta_local": "La respuesta correcta y más formal es repetir la misma frase: 'How do you do?'",
+      "respuesta_ia": "En contextos altamente formales, cuando te presentan a alguien por primera vez y te dice 'How do you do?', la respuesta formal y tradicional es contestar exactamente con la misma frase: 'How do you do?'. También es aceptable responder 'Pleased to meet you' o 'Nice to meet you'."
+    },
+    {
+      "pregunta": "¿Cómo saludarías formalmente por la mañana a tu profesor si su apellido es Martínez?",
+      "respuesta_local": "Se saluda diciendo: 'Good morning, Mr. Martínez.'",
+      "respuesta_ia": "La manera correcta y formal de dirigirse a un docente varón en inglés es utilizando el saludo del momento del día ('Good morning'), seguido del título de cortesía 'Mr.' y su apellido paterno: 'Good morning, Mr. Martínez'. Evita usar su nombre de pila directamente con el título de cortesía."
+    },
+    {
+      "pregunta": "¿Cómo se escribe de forma correcta en inglés la frase 'Tengo 16 años'?",
+      "respuesta_local": "Se escribe: 'I am 16 years old' (o simplemente 'I am 16').",
+      "respuesta_ia": "En inglés no se utiliza el verbo tener ('have') para expresar la edad, sino el verbo ser o estar ('to be'). La estructura gramatical correcta es: Sujeto + Verbo To Be (am/is/are) + número de años + years old. Por lo tanto, se dice: 'I am 16 years old'."
+    },
+    {
+      "pregunta": "Completa la oración con la forma adecuada del verbo to be en presente simple: 'They ____ students from CECyT 11.'",
+      "respuesta_local": "La palabra que completa la oración es 'are'.",
+      "respuesta_ia": "El pronombre personal de tercera persona del plural 'They' (Ellos/Ellas) se conjuga con la forma 'are' del verbo to be en presente simple. Por lo tanto, la oración completa correcta es: 'They are students from CECyT 11'."
+    },
+    {
+      "pregunta": "¿Cuál es la estructura correcta para formular una pregunta usando el verbo 'to be' para saber el origen de una persona?",
+      "respuesta_local": "La estructura correcta es: 'Where are you from?'",
+      "respuesta_ia": "Para hacer preguntas de información (Wh- questions) con el verbo 'to be', se coloca primero la palabra interrogativa ('Where'), seguida de la forma conjugada del verbo 'to be' ('are'), el sujeto ('you') y finalmente la preposición ('from'): 'Where are you from?'."
+    },
+    {
+      "pregunta": "¿Cómo se expresa correctamente en inglés 'la casa de mi abuela' usando el genitivo sajón?",
+      "respuesta_local": "Se expresa como: 'My grandmother's house'.",
+      "respuesta_ia": "Para indicar posesión en inglés con personas de manera natural, se utiliza el genitivo sajón. Primero se coloca el poseedor ('My grandmother'), se añade un apóstrofe seguido de la letra 's' ('s), y finalmente se escribe lo que se posee ('house'): 'My grandmother's house'."
+    },
+    {
+      "pregunta": "Si quieres decir 'Su libro (de él) está en la mesa', ¿qué adjetivo posesivo debes emplear al inicio?",
+      "respuesta_local": "Se debe emplear el adjetivo posesivo 'His'.",
+      "respuesta_ia": "Los adjetivos posesivos en inglés en tercera persona singular cambian según el género del poseedor. Para un poseedor masculino (él) se utiliza 'His', mientras que para un poseedor femenino (ella) se utiliza 'Her'. La frase correcta es: 'His book is on the table'."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre decir 'My sister's doctor' y 'My sisters' doctor'?",
+      "respuesta_local": "'My sister's doctor' se refiere al doctor de una sola hermana. 'My sisters' doctor' se refiere al doctor de dos o más hermanas.",
+      "respuesta_ia": "La diferencia radica en el plural del sustantivo poseedor. En 'My sister's doctor', el poseedor es singular ('sister'), por lo que se agrega apostrofe y 's'. En 'My sisters' doctor', el poseedor es plural ('sisters'), por lo que, al terminar en 's', únicamente se le añade el apóstrofe al final para denotar posesión de varias hermanas."
+    },
+    {
+      "pregunta": "¿Qué expresión debes usar para indicar que hay tres manzanas en el refrigerador?",
+      "respuesta_local": "Debes usar 'There are' (ej. 'There are three apples in the fridge').",
+      "respuesta_ia": "Para expresar la existencia de objetos en plural (tres manzanas), se debe emplear la forma 'There are'. La oración completa se estructura así: 'There are three apples in the refrigerator'."
+    },
+    {
+      "pregunta": "Completa la oración con la preposición de lugar adecuada: 'The notebook is _____ the table' (indicando que está sobre la superficie de la mesa).",
+      "respuesta_local": "La preposición correcta es 'on'.",
+      "respuesta_ia": "La preposición de lugar utilizada para indicar que un objeto se encuentra apoyado o haciendo contacto sobre una superficie plana (como una mesa, escritorio o pared) es 'on'. Por lo tanto, la oración completa es: 'The notebook is on the table'."
+    },
+    {
+      "pregunta": "¿Cómo se traduce la oración negativa 'No hay un televisor en mi habitación'?",
+      "respuesta_local": "Se traduce como: 'There is not a television in my bedroom' (o 'There isn't a TV...').",
+      "respuesta_ia": "Para negar la existencia de un elemento en singular, se coloca la palabra 'not' inmediatamente después de 'There is', pudiendo contraerse como 'There isn't'. La traducción estructurada correcta es: 'There is not a television in my bedroom'."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    },
+    {
+      "question_index": 9,
+      "topic_index": 3
+    },
+    {
+      "question_index": 10,
+      "topic_index": 3
+    },
+    {
+      "question_index": 11,
+      "topic_index": 3
+    }
+  ]
+}

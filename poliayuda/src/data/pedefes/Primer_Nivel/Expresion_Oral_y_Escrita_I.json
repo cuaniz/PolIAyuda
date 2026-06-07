@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Diferencia entre Lenguaje, Lengua, Habla y Norma",
+      "contenido_local": "El primer paso para dominar la expresión oral y escrita es entender las bases de la comunicación humana. El lenguaje es la capacidad innata de los seres humanos para comunicarse. La lengua es el sistema de signos o idioma estructurado que comparte una comunidad (por ejemplo, el español). El habla es el uso individual y práctico que cada persona hace de ese idioma en su vida diaria. Por último, la norma es el conjunto de reglas y lineamientos sociales que dictan lo que es correcto o aceptable dentro de una comunidad de hablantes.",
+      "ejemplo_local": "El lenguaje nos permite expresarnos. La lengua que compartimos en México es el español. Tu habla particular se nota cuando utilizas modismos locales como decir '¿qué onda?'. Sin embargo, la norma escolar te exigirá escribir o hablar de manera más formal diciendo '¿cómo estás?' en una exposición frente a tus profesores.",
+      "errores_comunes": "Confundir la palabra 'lengua' con 'lenguaje' de forma indistinta, o pensar que el habla coloquial o popular es incorrecta en todas las situaciones cuando en realidad solo rompe con la norma en ámbitos formales.",
+      "guia_emergencia": "Lenguaje: la facultad humana de comunicar. Lengua: el código o idioma común. Habla: el estilo personal al expresarse. Norma: las reglas de lo que es correcto."
+    },
+    {
+      "nombre": "Modelos Expositivos de Texto",
+      "contenido_local": "Para escribir textos informativos de manera clara y estructurada se emplean los modelos expositivos. Estos modelos son formatos organizativos que ayudan al escritor a dar orden a sus ideas según la intención del texto. El programa incluye los siguientes: General (presentación clara de información), Cronológico (organizado según la línea del tiempo), Confrontación (para comparar semejanzas y diferencias entre elementos), Causa-efecto (explica el origen de algo y sus consecuencias) y Tesis-antítesis-síntesis (para argumentar o contrastar puntos de vista opuestos buscando una conclusión).",
+      "ejemplo_local": "Si vas a escribir sobre la historia de la fundación del IPN, el modelo expositivo adecuado es el Cronológico (comenzando en 1936 hasta la actualidad). Si vas a redactar un texto comparando la educación presencial con la educación en línea, debes usar el modelo de Confrontación.",
+      "errores_comunes": "No planificar la estructura y mezclar un modelo de Confrontación con uno Cronológico de forma caótica, lo que resulta en un texto confuso y sin coherencia.",
+      "guia_emergencia": "Los modelos expositivos son recetas para estructurar tu escrito. ¿Vas a contar un proceso histórico? Usa el Cronológico. ¿Vas a comparar dos cosas? Usa Confrontación. ¿Buscas explicar el porqué de un suceso? Usa Causa-efecto."
+    },
+    {
+      "nombre": "Cualidades y Técnicas de la Exposición Oral",
+      "contenido_local": "Una exposición oral exitosa requiere un balance de cualidades técnicas (objetivas) e interpersonales (subjetivas). Las cualidades objetivas se enfocan en la claridad del mensaje, la coherencia de las ideas y la precisión del vocabulario. Las cualidades subjetivas se enfocan en el control de las emociones del expositor, como el autodominio de los nervios, el entusiasmo al hablar y la empatía con la audiencia. Además, se deben implementar técnicas de exposición que utilicen apoyos visuales y mantengan una correcta modulación de la voz.",
+      "ejemplo_local": "Al presentar un proyecto frente al grupo, mantienes contacto visual (cualidad subjetiva de empatía) y utilizas un rotafolio o diapositivas bien organizados con conceptos puntuales (técnica de apoyo visual) en lugar de leer hojas completas.",
+      "errores_comunes": "Leer de forma literal las diapositivas o apuntes sin mirar a los compañeros, hablar con un tono de voz monótono o plano y no controlar los movimientos corporales debido a los nervios.",
+      "guia_emergencia": "Exponer bien requiere dominar el tema (claridad objetiva), dominar tus nervios (autodominio subjetivo) y usar recursos dinámicos sin leer mecánicamente."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la diferencia entre lengua y habla?",
+      "respuesta_local": "La lengua es el sistema abstracto de signos o idioma compartido por una comunidad, mientras que el habla es el uso concreto, físico e individual que hace cada persona de ese idioma.",
+      "respuesta_ia": "De acuerdo con la Unidad 1 del programa, la lengua es un código lingüístico social e inmaterial que pertenece a una comunidad de hablantes (como el español). El habla es la realización física e individual de la lengua efectuada por el hablante en un momento y contexto determinados."
+    },
+    {
+      "pregunta": "Si un estudiante utiliza expresiones locales de su comunidad, ¿a qué concepto lingüístico pertenece esto?",
+      "respuesta_local": "Pertenece al concepto de habla, ya que es la realización y variación individual o regional de la lengua.",
+      "respuesta_ia": "Pertenece al concepto de habla. El habla muestra el carácter dinámico y las variaciones lingüísticas del idioma según la geografía, edad o grupo social del emisor, manifestando la lengua en la vida real."
+    },
+    {
+      "pregunta": "¿Qué es la norma lingüística y por qué es importante en la escuela?",
+      "respuesta_local": "Es el conjunto de reglas que determinan el uso correcto de una lengua y es importante porque estandariza la comunicación formal en ámbitos académicos.",
+      "respuesta_ia": "Según el programa del IPN, la norma es el conjunto de reglas y preferencias de uso aceptadas socialmente como el estándar de corrección. Es crucial en el contexto educativo porque enseña a los estudiantes a estructurar sus mensajes con un nivel formal y adecuado para la comunicación profesional."
+    },
+    {
+      "pregunta": "¿Qué modelo expositivo utilizarías para redactar la historia del Instituto Politécnico Nacional?",
+      "respuesta_local": "Se debe usar el modelo expositivo cronológico, ya que organiza los acontecimientos de acuerdo con la fecha y el paso del tiempo.",
+      "respuesta_ia": "El modelo adecuado es el modelo expositivo cronológico de la Unidad 2. Permite presentar de forma secuencial y ordenada los sucesos históricos, desde la creación del IPN en 1936 bajo el periodo del presidente Lázaro Cárdenas hasta sus aportes tecnológicos de la época moderna."
+    },
+    {
+      "pregunta": "¿En qué consiste el modelo expositivo de Confrontación?",
+      "respuesta_local": "Consiste en estructurar un texto comparando dos o más objetos, ideas o conceptos para destacar sus semejanzas y diferencias.",
+      "respuesta_ia": "Dentro del estudio de los modelos expositivos de la Unidad 2, el modelo de confrontación se define como la técnica que contrasta dos alternativas u opiniones con el fin de ponderar sus ventajas, desventajas, características comunes o discrepancias lógicas."
+    },
+    {
+      "pregunta": "¿Por qué es importante el modelo causa-efecto al redactar un informe científico?",
+      "respuesta_local": "Porque permite explicar de manera lógica qué factores originaron un fenómeno y cuáles fueron sus consecuencias directas.",
+      "respuesta_ia": "Es vital porque proporciona una estructura analítica rigurosa. En la redacción de informes o textos académicos, ayuda a establecer un hilo conductor sólido donde se demuestra el origen de una situación (causa) y su impacto o repercusión en el entorno (efecto)."
+    },
+    {
+      "pregunta": "¿Cuáles son las cualidades subjetivas que debe mostrar un expositor oral?",
+      "respuesta_local": "El autodominio de las emociones, el entusiasmo, la empatía hacia el público y la honestidad al presentar sus ideas.",
+      "respuesta_ia": "Las cualidades subjetivas de la Unidad 3 corresponden a las actitudes y el manejo psicológico del expositor. Incluyen el autodominio (controlar el miedo escénico), el entusiasmo (transmitir pasión por el tema), la honestidad y la empatía para mantener una buena relación con la audiencia."
+    },
+    {
+      "pregunta": "¿Cómo puede un estudiante evitar que su exposición suene monótona y aburrida?",
+      "respuesta_local": "Utilizando la modulación de voz para variar el tono, el volumen y el ritmo, además de realizar pausas y mantener contacto visual.",
+      "respuesta_ia": "Para romper la monotonía, el expositor debe trabajar en la modulación de la voz (técnica vocal), ajustando el volumen para destacar palabras clave, variando el ritmo para dar dinamismo al discurso y apoyándose en un lenguaje corporal expresivo y profesional."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre los aspectos objetivos y subjetivos de la exposición oral?",
+      "respuesta_local": "Los objetivos se refieren a la precisión y claridad de la información; los subjetivos se refieren a la actitud, manejo de emociones y conexión personal.",
+      "respuesta_ia": "Según la Unidad 3, los aspectos objetivos evalúan la calidad técnica del mensaje enviado (precisión conceptual, estructura del contenido y claridad lingüística). Los aspectos subjetivos evalúan el comportamiento, actitud, manejo del lenguaje no verbal y la capacidad emocional del expositor para conectar con su público."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

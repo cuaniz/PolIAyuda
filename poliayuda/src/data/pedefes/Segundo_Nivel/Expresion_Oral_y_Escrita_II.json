@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Análisis Literario y Niveles de Análisis",
+      "contenido_local": "El análisis literario consiste en examinar las partes de un texto para comprender su estructura, su arte y su significado. De acuerdo con el programa, este análisis se compone de tres niveles: el nivel informativo (lo que textualmente sucede, argumento y personajes), el nivel ideológico (las ideas, el pensamiento del autor y el contexto de la obra) y el nivel estilístico (los recursos de la lengua, el estilo y las figuras literarias utilizadas).",
+      "ejemplo_local": "Paso a paso para realizar un análisis literario básico:\n1. Lectura atenta: Leer el texto de principio a fin.\n2. Nivel Informativo: Responder ¿qué ocurre?, ¿quiénes actúan?, ¿dónde y cuándo?\n3. Nivel Estilístico: Identificar qué palabras llamativas o figuras literarias (como metáforas) usó el autor.\n4. Nivel Ideológico: Reflexionar sobre qué mensaje social, político o moral quería transmitir el autor en su época.",
+      "errores_comunes": "Confundir el nivel informativo con el ideológico, es decir, limitarse a contar la historia del texto sin analizar cuál es el mensaje o la crítica del autor de fondo.",
+      "guia_emergencia": "En corto: El nivel informativo es el '¿qué pasa?', el estilístico es '¿cómo se adorna el texto?' y el ideológico es '¿qué significa o qué mensaje oculto tiene?'."
+    },
+    {
+      "nombre": "Cualidades de la Expresión Escrita: Fondo y Forma",
+      "contenido_local": "Al redactar un texto expresivo, se deben cuidar dos aspectos fundamentales: el fondo y la forma. El fondo se refiere al contenido del texto, es decir, las ideas, la coherencia, el tema y la claridad del mensaje. La forma representa la estructura externa y técnica del texto, lo cual incluye la ortografía, la gramática, la distribución en párrafos y la tipografía.",
+      "ejemplo_local": "Paso a paso para pulir una redacción:\n1. Revisión de Fondo: Leer el texto completo y preguntarse si se entiende la idea central y si el argumento tiene lógica.\n2. Revisión de Forma: Revisar palabra por palabra buscando faltas de ortografía, errores de puntuación y asegurando que las oraciones estén bien unidas.",
+      "errores_comunes": "Preocuparse únicamente por la ortografía (forma) y descuidar la coherencia de las ideas (fondo), dando como resultado textos sin sentido pero bien escritos.",
+      "guia_emergencia": "En corto: El fondo es el 'qué' dices (las ideas); la forma es el 'cómo' lo dices (la ortografía y la estructura)."
+    },
+    {
+      "nombre": "Cualidades de la Expresión Oral",
+      "contenido_local": "La expresión oral requiere de habilidades específicas para lograr captar y mantener la atención del público durante una exposición escolar o presentación. Las cualidades principales son la fluidez (hablar con facilidad y sin tropiezos), el ritmo (velocidad y pausas adecuadas), la emotividad (expresar sentimientos con la voz), la coherencia (orden lógico al hablar) y el volumen (intensidad de la voz adaptada al espacio).",
+      "ejemplo_local": "Preparación paso a paso de una exposición oral:\n1. Coherencia: Organizar las ideas en inicio, desarrollo y cierre.\n2. Volumen: Ensayar en un espacio grande para asegurar que se escuche hasta la última fila.\n3. Ritmo y Fluidez: Hacer pausas estratégicas para respirar y evitar las muletillas como 'este', 'eh' o 'bueno'.",
+      "errores_comunes": "Hablar de manera monótona (sin ritmo ni emotividad) o leer directamente las diapositivas de la presentación escolar.",
+      "guia_emergencia": "En corto: Para exponer bien cuida tu volumen (que te escuchen), tu fluidez (habla seguro sin trabarte) y tu coherencia (que tus ideas tengan orden)."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuáles son los tres niveles del análisis literario indicados en el programa de estudios?",
+      "respuesta_local": "Los niveles son el informativo (hechos y personajes), el estilístico (figuras literarias y estilo) y el ideológico (ideas y contexto del autor).",
+      "respuesta_ia": "De acuerdo con el programa de Expresión Oral y Escrita II, los niveles de análisis literario son tres: el nivel informativo, enfocado en el argumento del texto; el nivel estilístico, que analiza las figuras literarias y formas de expresión; y el nivel ideológico, que desentraña el pensamiento, contexto y valores del autor."
+    },
+    {
+      "pregunta": "Si estás analizando el contexto social e histórico en el que un autor escribió su obra, ¿en qué nivel de análisis te encuentras?",
+      "respuesta_local": "Te encuentras en el nivel ideológico del análisis literario.",
+      "respuesta_ia": "Te encuentras en el nivel ideológico, ya que este nivel se enfoca en comprender el pensamiento de la época, los valores, la postura social del autor y el contexto histórico-cultural reflejado en el texto."
+    },
+    {
+      "pregunta": "En la obra de 'Caperucita Roja', ¿cuál sería un ejemplo del nivel informativo y cuál del ideológico?",
+      "respuesta_local": "Informativo: Una niña lleva pan a su abuela y se cruza con un lobo. Ideológico: La advertencia social de la época sobre confiar en extraños.",
+      "respuesta_ia": "En 'Caperucita Roja', el nivel informativo es la trama literal: la niña desobedece a su madre, toma el camino largo y el lobo la engaña. El nivel ideológico es la advertencia moral de la época para infundir prudencia y obediencia en los niños frente a los peligros sociales (los 'lobos')."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre el 'fondo' y la 'forma' de un texto expresivo?",
+      "respuesta_local": "El fondo es el contenido y las ideas que se transmiten; la forma es el aspecto físico y normativo de la escritura (ortografía, gramática, estructura).",
+      "respuesta_ia": "El fondo representa la materia intelectual y emocional del texto (el tema, los argumentos, el mensaje y la coherencia lógica), mientras que la forma es la manera en que se construye y presenta visual y gramaticalmente (ortografía, puntuación, sintaxis y estructura de párrafos)."
+    },
+    {
+      "pregunta": "Si un estudiante escribe un texto con excelente ortografía pero sin coherencia lógica en sus ideas, ¿qué cualidad de la redacción falló?",
+      "respuesta_local": "Falló la cualidad del fondo del texto.",
+      "respuesta_ia": "Falló la cualidad del fondo. Aunque la forma es impecable (buena ortografía y presentación externa), el texto carece de claridad y coherencia en sus ideas, lo cual pertenece directamente al fondo del proceso de redacción."
+    },
+    {
+      "pregunta": "Escribe un ejemplo de aplicación donde se muestre el correcto balance de fondo y forma.",
+      "respuesta_local": "Un texto que expone una felicitación: 'Querido amigo, te deseo un feliz cumpleaños' (forma correcta de escribir, fondo claro y emotivo).",
+      "respuesta_ia": "Un correo a un profesor solicitando una revisión de examen: 'Estimado profesor, solicito amablemente la revisión de mi calificación debido a que...' Este texto balancea la forma (respetuoso, sin faltas de ortografía, formal) y el fondo (el mensaje preciso y los argumentos claros del porqué se solicita la revisión)."
+    },
+    {
+      "pregunta": "¿Cuáles son las cualidades de la expresión oral explicadas en el programa?",
+      "respuesta_local": "Las cualidades fundamentales son: fluidez, ritmo, emotividad, coherencia y volumen.",
+      "respuesta_ia": "Las cualidades primordiales de la expresión oral según el programa de estudios son la fluidez (facilidad verbal), el ritmo (velocidad y pausas correctas), la emotividad (conexión sentimental con la voz), la coherencia (organización lógica de ideas) y el volumen (potencia acústica de la voz)."
+    },
+    {
+      "pregunta": "¿Por qué es importante mantener una modulación adecuada de ritmo y volumen durante una exposición?",
+      "respuesta_local": "El volumen asegura que todos nos escuchen con claridad, y el ritmo evita que el discurso sea monótono y que la audiencia se aburra.",
+      "respuesta_ia": "Una correcta modulación del volumen garantiza que el mensaje sea audible para todos los participantes en el aula, mientras que el ritmo alternado evita la monotonía, ayuda a enfatizar los puntos más importantes del discurso y mantiene activo el interés del auditorio."
+    },
+    {
+      "pregunta": "¿Cuál es un ejercicio útil para entrenar la fluidez y evitar las muletillas antes de exponer?",
+      "respuesta_local": "Tratar de hablar de corrido durante 30 segundos sobre un tema cualquiera, sin pausar y sin usar palabras como 'este' o 'eh'.",
+      "respuesta_ia": "Un ejercicio práctico consiste en seleccionar un objeto al azar (ej. un sacapuntas) e intentar dar un discurso continuo sobre él durante 30 a 60 segundos con un volumen constante, forzándote a mantener el ritmo y omitir muletillas comunes como 'eh', 'este' o 'pues' para entrenar la agilidad mental."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

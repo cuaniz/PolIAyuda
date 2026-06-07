@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Organización de Archivos y Carpetas (Estructura de Directorios)",
+      "contenido_local": "La estructura de directorios permite organizar archivos de manera jerárquica en carpetas y subcarpetas dentro del sistema operativo. Facilita las tareas de creación, copiado, movimiento, renombrado y eliminación de información para mantener el orden en la computadora.",
+      "ejemplo_local": "Para ordenar tus materias del semestre:\n1. Ve al escritorio, haz clic derecho y selecciona Nuevo -> Carpeta.\n2. Nómbrala 'Primer_Semestre'.\n3. Entra a la carpeta y crea una subcarpeta llamada 'Computacion_Basica_I'.\n4. Mueve dentro de ella tus archivos de prácticas escolares organizados por número.",
+      "errores_comunes": "Guardar todos los documentos revueltos en la carpeta de Descargas o directamente en el Escritorio sin clasificación, lo que ocasiona pérdida de archivos y pérdida de tiempo al buscarlos.",
+      "guia_emergencia": "En corto: Organiza tus archivos como si fueran cajones de tu clóset. Una carpeta principal para el semestre y carpetas adentro para cada materia. ¡No dejes todo tirado en el escritorio!"
+    },
+    {
+      "nombre": "Modelos para Búsqueda de Información (Gavilán y Big6)",
+      "contenido_local": "Son metodologías sistemáticas para investigar en Internet de manera inteligente y crítica. El modelo Gavilán se enfoca en resolver problemas de información en 4 pasos, mientras que Big6 ayuda a definir tareas, buscar estrategias, localizar fuentes confiables, sintetizar y evaluar los resultados.",
+      "ejemplo_local": "Investigar sobre 'Seguridad Informática' usando el modelo de búsqueda:\n1. Define la pregunta guía: ¿Qué es el malware y cómo protegerse?\n2. Elige palabras clave para buscar (ej. 'prevención virus informáticos').\n3. Evalúa y selecciona información únicamente de páginas institucionales o educativas (.edu o .org).\n4. Sintetiza la información relevante en un resumen con tus propias palabras.",
+      "errores_comunes": "Copiar y pegar los primeros resultados de Google (como blogs informales o Wikipedia) sin verificar el autor, la fecha de actualización o si la fuente es confiable.",
+      "guia_emergencia": "En corto: No te quedes con el primer link de Google. Planea qué vas a buscar, usa palabras clave claras, selecciona páginas de universidades u organismos oficiales, y explica el tema con tus propias palabras."
+    },
+    {
+      "nombre": "Formato y Diseño en Procesadores de Textos",
+      "contenido_local": "Consiste en dar una estructura y diseño visual limpio a los textos para cumplir con estándares académicos. Incluye la configuración de márgenes, orientación de página, saltos de sección, tipos y tamaños de fuente, interlineado, sangrías, numeración de páginas y el uso correcto de tablas.",
+      "ejemplo_local": "Dar formato formal a un reporte escolar:\n1. Abre la pestaña 'Disposición' o 'Diseño de página' y pon márgenes normales (2.5 cm arriba/abajo y 3 cm izquierda/derecha).\n2. Selecciona todo el texto y aplica fuente Arial de 12 puntos.\n3. En el grupo 'Párrafo', pon alineación Justificada e interlineado de 1.5 líneas.\n4. Inserta el número de página en la parte inferior desde la pestaña 'Insertar'.",
+      "errores_comunes": "Presionar la tecla 'Enter' muchas veces para pasar a la siguiente hoja en lugar de usar un 'Salto de página', lo que desorganiza todo el documento al hacer cualquier cambio futuro.",
+      "guia_emergencia": "En corto: Un trabajo formal debe verse ordenado. Usa una sola tipografía legible, justifica tus párrafos para que se alineen bien en los dos lados, pon márgenes estándar y usa 'Ctrl + Enter' para cambiar de página."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Por qué es importante usar una estructura de directorios en tu computadora escolar?",
+      "respuesta_local": "Permite clasificar tus tareas por materias y semestres, evitando perder tus archivos o confundir versiones de trabajos.",
+      "respuesta_ia": "Una estructura de directorios jerárquica en el nivel medio superior es indispensable para la optimización del tiempo de estudio. Facilita la localización inmediata de archivos, evita la sobreescritura accidental de tareas y permite realizar respaldos o copias de seguridad de forma rápida y organizada."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre copiar y mover un archivo en tu computadora?",
+      "respuesta_local": "Copiar duplica el archivo en una nueva carpeta manteniendo el original, mientras que mover lo cambia de lugar de forma definitiva.",
+      "respuesta_ia": "Copiar (Ctrl+C y Ctrl+V) clona el archivo, generando un duplicado independiente en la ubicación de destino. Mover (Ctrl+X y Ctrl+V o arrastrar) transfiere el archivo original a la nueva ubicación, eliminándolo del directorio de origen, lo que evita acumular archivos duplicados innecesarios."
+    },
+    {
+      "pregunta": "¿Cómo recuperas una tarea que borraste por error de tus carpetas escolares?",
+      "respuesta_local": "Abre la 'Papelera de reciclaje' en el escritorio de tu sistema operativo, busca el archivo, haz clic derecho sobre él y selecciona 'Restaurar'.",
+      "respuesta_ia": "Los sistemas operativos gráficos no eliminan los archivos de forma definitiva de inmediato, sino que los envían a un área temporal llamada Papelera de reciclaje. Para recuperarlo de forma segura, debes acceder a ella, localizar tu archivo de práctica, dar clic secundario y elegir la opción 'Restaurar', lo que devolverá el archivo a su carpeta original."
+    },
+    {
+      "pregunta": "¿Qué se debe hacer en el primer paso de una investigación bajo los modelos Gavilán o Big6?",
+      "respuesta_local": "Definir claramente qué necesitas investigar formulando una pregunta concreta y determinando los subtemas que debes responder.",
+      "respuesta_ia": "El primer paso consiste en delimitar y definir el problema de información. El estudiante debe plantear una pregunta inicial que sirva como guía de investigación e identificar exactamente qué conceptos, datos o subtemas necesita conocer para resolver el problema antes de proceder a realizar búsquedas al azar."
+    },
+    {
+      "pregunta": "¿Cuáles son los principales criterios para saber si una página web de Internet es confiable?",
+      "respuesta_local": "Que pertenezca a una institución educativa (.edu) u oficial (.gob), que tenga un autor o especialista responsable y que muestre fecha de actualización reciente.",
+      "respuesta_ia": "Para validar críticamente fuentes de información digitales, se deben analizar cuatro elementos: 1) Autoría (especialistas reconocidos o instituciones prestigiosas), 2) Objetividad (información basada en datos científicos, no en opiniones), 3) Actualización (fechas de edición recientes) y 4) Rigor (presencia de referencias bibliográficas o citas académicas)."
+    },
+    {
+      "pregunta": "¿Por qué copiar y pegar información textual de Internet sin procesar afecta tu desempeño académico?",
+      "respuesta_local": "Se considera plagio académico, no demuestra que comprendiste el tema y el trabajo puede ser anulado por el docente.",
+      "respuesta_ia": "El copiar y pegar de manera literal ('copy-paste') bloquea el desarrollo del pensamiento crítico y las habilidades de síntesis que promueve el modelo por competencias del IPN. Además, constituye plagio de propiedad intelectual. La manera correcta de usar la información es analizarla, compararla, redactar interpretaciones propias (paráfrasis) e incluir las referencias bibliográficas correspondientes."
+    },
+    {
+      "pregunta": "¿Por qué es incorrecto usar la tecla 'Enter' continuamente para separar las hojas en un procesador de textos?",
+      "respuesta_local": "Porque crea espacios vacíos artificiales que desalinean todo el documento si agregas o borras texto en las páginas de arriba.",
+      "respuesta_ia": "Hacer saltos de página con la tecla 'Enter' genera un flujo de párrafos invisibles y vacíos. Al modificar cualquier elemento superior (como cambiar el tamaño de letra o añadir una línea), toda esa holgura se recorre, desestructurando el resto del reporte. El método correcto es usar la herramienta de 'Salto de página' que bloquea el inicio de la siguiente hoja sin importar los cambios anteriores."
+    },
+    {
+      "pregunta": "¿Qué función cumple el interlineado en los reportes escolares del procesador de textos?",
+      "respuesta_local": "Determina el espacio vertical que hay entre cada renglón de texto, mejorando la lectura del documento.",
+      "respuesta_ia": "El interlineado ajusta la distancia vertical entre las líneas de texto dentro de un párrafo. Su objetivo en entregas académicas del nivel medio superior (donde habitualmente se solicita interlineado de 1.5 o doble) es optimizar la legibilidad de la lectura, permitiendo una revisión cómoda y dando espacio para correcciones por parte de los profesores."
+    },
+    {
+      "pregunta": "¿Qué beneficios aporta la alineación 'Justificada' a tus trabajos del bachillerato?",
+      "respuesta_local": "Reparte el texto equitativamente entre los márgenes izquierdo y derecho, dando un aspecto limpio, profesional y formal.",
+      "respuesta_ia": "La justificación de texto distribuye las palabras de manera uniforme entre los márgenes seleccionados del documento, alineando los dos lados del párrafo. Esto elimina los contornos irregulares a la derecha, brindando una estructura visual homogénea y formal requerida en proyectos de investigación, ensayos e informes oficiales."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Fórmulas y Funciones en Hojas de Cálculo",
+      "contenido_local": "Uso de operadores aritméticos, fórmulas y funciones básicas en la hoja electrónica de cálculo para procesar datos numéricos de forma automática. Las funciones principales de este programa incluyen SUMA, PROMEDIO, SI (condicional), CONTAR.SI, MIN, MAX, PRODUCTO, RAÍZ y POTENCIA.",
+      "ejemplo_local": "Para calcular el promedio de calificaciones en el rango de celdas A1 hasta A5 y determinar de forma automática si el alumno aprobó o no:\n1. Selecciona la celda B1 y escribe: '=PROMEDIO(A1:A5)' para calcular el promedio.\n2. Selecciona la celda C1 y usa la función condicional SI escribiendo: '=SI(B1>=6, \"Aprobado\", \"Reprobado\")'. El sistema mostrará la palabra correcta de acuerdo con el resultado obtenido en el promedio.",
+      "errores_comunes": "Olvidar escribir el signo de igual (=) al inicio, escribir incorrectamente los nombres de las funciones, usar comas en lugar de dos puntos para definir rangos continuos (ej. escribir A1,A5 en lugar de A1:A5) y no cerrar los paréntesis.",
+      "guia_emergencia": "En corto: Una fórmula la creas tú de forma manual celda por celda (ej: =A1+B1), mientras que una función es una herramienta ya programada en la aplicación con su propio nombre (ej: =SUMA(A1:B1)). Siempre inicia con '='."
+    },
+    {
+      "nombre": "Administración de Datos en Hojas de Cálculo",
+      "contenido_local": "Herramientas diseñadas para organizar, resumir y filtrar bases de datos extensas. Permite ordenar la información de forma alfabética o numérica, aplicar filtros para visualizar únicamente los registros que cumplen con criterios específicos, y generar tablas dinámicas para cruzar variables sin escribir fórmulas complejas.",
+      "ejemplo_local": "Para aplicar un filtro a una tabla y ver solo a los alumnos de segundo semestre:\n1. Selecciona los encabezados de tu tabla de datos.\n2. En la pestaña Datos, haz clic en el botón 'Filtro'. Aparecerán flechas de opción en tus encabezados.\n3. Haz clic en la flecha de la columna 'Semestre', desmarca todas las casillas, marca únicamente la casilla con el número '2' y presiona Aceptar.",
+      "errores_comunes": "Aplicar filtros cuando hay filas completamente vacías en medio de la tabla de datos (lo que rompe la selección automática), confundir orden ascendente con descendente, y no actualizar la tabla dinámica tras realizar cambios en la base de datos de origen.",
+      "guia_emergencia": "En corto: Ordenar reubica tus filas; filtrar oculta temporalmente la información que no necesitas ver en el momento; y las tablas dinámicas resumen bases de datos completas en un reporte sencillo."
+    },
+    {
+      "nombre": "Estructura y Formato de Páginas Web con HTML",
+      "contenido_local": "Creación de páginas web mediante lenguaje de etiquetas de hipertexto (HTML). Permite dar estructura lógica a una página web mediante la definición del encabezado (head), el cuerpo (body), así como estructurar texto, dar formato (alineación, fuentes, listas) e insertar objetos externos como imágenes, hipervínculos, tablas y marcos (frames).",
+      "ejemplo_local": "Paso a paso para crear un archivo web básico con un título y un párrafo:\n1. Abre tu editor de texto plano (como Bloc de notas) y escribe:\n<html>\n  <head>\n    <title>Página de Computación II</title>\n  </head>\n  <body>\n    <h1>Hola IPN</h1>\n    <p>Esta es mi primera página web.</p>\n  </body>\n</html>\n2. Guarda el documento con el nombre 'index.html'.\n3. Abre el archivo guardado con tu navegador favorito para ver el resultado.",
+      "errores_comunes": "Olvidar cerrar las etiquetas abiertas (no poner la diagonal '/' en la de cierre, ej: </p>), escribir mal el nombre de las etiquetas, guardar el archivo con formato '.txt' en lugar de '.html', y colocar rutas de imágenes locales incorrectas.",
+      "guia_emergencia": "En corto: HTML funciona a base de etiquetas que van en parejas de apertura y cierre: <etiqueta>contenido</etiqueta>. Todo el contenido visible para los usuarios en la web se programa estrictamente entre <body> y </body>."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la diferencia principal entre una fórmula y una función en una hoja de cálculo?",
+      "respuesta_local": "La fórmula es construida de forma manual por el usuario (ej: =A1+B1), mientras que la función es una herramienta ya preestablecida por el programa que realiza cálculos automáticos bajo un nombre específico (ej: =SUMA(A1:B1)).",
+      "respuesta_ia": "La diferencia fundamental radica en el origen del cálculo. Una fórmula la define el usuario combinando operadores aritméticos comunes y referencias de celdas según sus necesidades individuales. Por otro lado, una función es una fórmula simplificada e integrada por defecto en la hoja de cálculo para automatizar operaciones recurrentes o complejas de manera ágil y con menos probabilidad de error de escritura (como PROMEDIO o SI)."
+    },
+    {
+      "pregunta": "Si tienes las notas de un alumno en las celdas C1, C2, C3 y C4, ¿qué función debes utilizar para obtener la calificación más baja?",
+      "respuesta_local": "Debes utilizar la función MIN, escribiéndola como: '=MIN(C1:C4)'",
+      "respuesta_ia": "La función que debes utilizar para identificar el valor mínimo es MIN. Para realizar la operación de manera correcta sobre el conjunto de celdas del alumno, debes ingresar la instrucción '=MIN(C1:C4)' en la celda donde deseas colocar el resultado."
+    },
+    {
+      "pregunta": "Escribe la estructura correcta de la función condicional SI para mostrar 'Aprobado' si la celda D2 es mayor o igual a 6, y 'Reprobado' en caso contrario.",
+      "respuesta_local": "=SI(D2>=6, \"Aprobado\", \"Reprobado\")",
+      "respuesta_ia": "La estructura exacta es: `=SI(D2>=6, \"Aprobado\", \"Reprobado\")`. Esta función lógica evalúa la condición especificada en el primer argumento, devolviendo el texto 'Aprobado' si la condición resulta verdadera, o 'Reprobado' si resulta falsa. Los textos deben ir siempre entre comillas dobles."
+    },
+    {
+      "pregunta": "¿Para qué sirve la herramienta 'Filtro' en una hoja de cálculo y qué le ocurre a los datos que no cumplen el criterio establecido?",
+      "respuesta_local": "Sirve para mostrar únicamente la información que cumple con el criterio que necesitas analizar. Los datos que no cumplen con las reglas se ocultan de forma temporal en la pantalla, pero no se eliminan de la hoja de cálculo.",
+      "respuesta_ia": "La herramienta Filtro te permite examinar de manera segmentada bases de datos voluminosas sin alterar su estructura general. Su uso ayuda a aislar las filas que reúnen ciertas propiedades para analizarlas por separado. Los datos excluidos no sufren modificaciones ni se borran, simplemente permanecen ocultos a la vista del usuario hasta que se limpie o desactive el filtro."
+    },
+    {
+      "pregunta": "¿Cuál es la función principal de una Tabla Dinámica en la administración de datos?",
+      "respuesta_local": "Permite resumir, analizar y agrupar grandes cantidades de datos cruzando variables mediante el arrastre interactivo de filas y columnas, sin necesidad de escribir fórmulas manuales.",
+      "respuesta_ia": "La función primordial de una Tabla Dinámica es consolidar bases de datos masivas en reportes ejecutivos cortos e interactivos. El usuario puede arrastrar columnas, filtrar variables sobre la marcha y visualizar sumas, promedios o conteos en segundos, lo que facilita de gran manera el análisis rápido de grandes volúmenes de información para la toma de decisiones."
+    },
+    {
+      "pregunta": "Si deseas organizar una lista de estudiantes de la 'A' a la 'Z' basándote en su apellido paterno, ¿qué configuración debes aplicar?",
+      "respuesta_local": "Debes seleccionar la columna de los apellidos, utilizar la opción 'Ordenar de A a Z' y asegurarte de elegir 'Ampliar la selección' si el programa lo solicita para no mezclar los datos de las filas.",
+      "respuesta_ia": "Para ordenar alfabéticamente a los estudiantes por su apellido, debes colocar el cursor sobre la columna correspondiente de apellidos, ir a la pestaña 'Datos' y pulsar el botón de ordenamiento ascendente (A-Z). Al hacerlo, si la aplicación detecta que hay más datos asociados en la fila, te preguntará si deseas 'Ampliar la selección', acción que debes aceptar obligatoriamente para mover toda la fila junta y conservar intactos los datos personales de cada alumno."
+    },
+    {
+      "pregunta": "¿Cuáles son las dos secciones principales en las que se divide un documento HTML y qué contiene cada una?",
+      "respuesta_local": "Se divide en el Encabezado (<head>), que almacena información del sistema y el título de la pestaña, y el Cuerpo (<body>), que contiene todo el material visible (textos, imágenes, tablas) de la página web.",
+      "respuesta_ia": "Un archivo HTML se compone estructuralmente de: \n1. `<head>`: Contiene los metadatos necesarios para el navegador (configuración del idioma, enlaces a hojas de estilos, scripts de programación y la etiqueta `<title>` que asigna el nombre de la pestaña).\n2. `<body>`: Representa el área de contenido de la página, agrupando todos los textos, hipervínculos, imágenes, formularios y demás elementos multimedia que interactúan con el visitante."
+    },
+    {
+      "pregunta": "¿Qué etiqueta se utiliza en HTML para crear un hipervínculo a otra página web y cuál es su atributo principal?",
+      "respuesta_local": "Se utiliza la etiqueta de anclaje `<a>` y su atributo principal es 'href', que indica la dirección URL de destino a la que enviará el enlace.",
+      "respuesta_ia": "Para generar hipervínculos en un documento web, se emplea la etiqueta `<a>` (ancla). Esta debe contener obligatoriamente el atributo `href` (hypertext reference), que es donde se especifica la URL exacta a la que debe redirigirse al usuario una vez haga clic en el texto interactivo. Por ejemplo: `<a href=\"https://www.ipn.mx\">IPN</a>`."
+    },
+    {
+      "pregunta": "Escribe el fragmento de código HTML necesario para insertar una imagen llamada 'logocet.png' que se encuentra en la misma carpeta que el archivo HTML.",
+      "respuesta_local": "<img src=\"logocet.png\" alt=\"Logo del CET\">",
+      "respuesta_ia": "El fragmento de código correspondiente para colocar la imagen es: `<img src=\"logocet.png\" alt=\"Logo del CET\">`. La etiqueta `<img>` carece de etiqueta de cierre independiente. Utiliza el atributo obligatorio `src` para señalar la localización del archivo de imagen y el atributo opcional `alt` para proveer texto alternativo útil para la accesibilidad y en caso de que la imagen falle en su carga."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

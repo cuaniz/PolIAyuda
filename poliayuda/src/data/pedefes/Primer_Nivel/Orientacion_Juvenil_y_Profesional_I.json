@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Etapas del Ciclo Vital y Adolescencia",
+      "contenido_local": "El ciclo vital comprende el desarrollo humano desde la concepción hasta la muerte, pasando por etapas clave como la infancia, la adolescencia, la adultez y la vejez. Durante la adolescencia, se experimentan profundos cambios biopsicosociales esenciales para la conformación de la identidad. Esta construcción de identidad se ve influenciada de manera directa por la familia, la escuela (fomentando la identidad politécnica en el IPN) y otros grupos sociales.",
+      "ejemplo_local": "Paso 1: Identifica tu edad actual y sitúate en la etapa de desarrollo correspondiente (adolescencia). Paso 2: Realiza una lista de los cambios físicos, psicológicos y sociales más notables que has experimentado recientemente. Paso 3: Identifica cómo influyen tu familia y tu escuela preparatoria del IPN en las decisiones que tomas en tu día a día.",
+      "errores_comunes": "Creer que la adolescencia solo se define por cambios físicos o biológicos, ignorando el fuerte impacto psicológico, social y ético en la conformación de la identidad personal.",
+      "guia_emergencia": "El ciclo vital son las etapas de tu vida (de nacer a morir). La adolescencia es la etapa clave para definir tu identidad mezclando tus cambios biológicos y lo que aprendes en tu casa, amigos y escuela."
+    },
+    {
+      "nombre": "Habilidades Sociales e Inteligencias Múltiples",
+      "contenido_local": "Consiste en el reconocimiento de las capacidades sociocognitivas y afectivas individuales a través de la teoría de las inteligencias múltiples. Las habilidades sociales permiten a los estudiantes interactuar de manera constructiva con su entorno. Una herramienta fundamental para evaluar y optimizar estas capacidades es el análisis FODA personal, el cual ayuda a identificar fortalezas, oportunidades, debilidades y amenazas personales.",
+      "ejemplo_local": "Paso 1: Realiza una lista con tres habilidades en las que seas muy bueno (ej. escuchar, hablar en público) y tres en las que tengas dificultad. Paso 2: Clasifica estas habilidades bajo la teoría de las inteligencias múltiples (ej. inteligencia lingüística o interpersonal). Paso 3: Elabora un cuadro FODA básico donde organices estos puntos para planificar tu mejora académica.",
+      "errores_comunes": "Asumir que solo existe la inteligencia académica clásica (como matemáticas) y restar importancia a las inteligencias emocional y social, o confundir las debilidades internas con las amenazas del entorno externo en el FODA.",
+      "guia_emergencia": "Todos somos listos de formas diferentes (inteligencias múltiples). Las habilidades sociales te sirven para relacionarte mejor identificando tus puntos fuertes y débiles con un análisis FODA."
+    },
+    {
+      "nombre": "Estrategias de Solución de Problemas y Comunicación Asertiva",
+      "contenido_local": "Implica la aplicación práctica de herramientas sociocognitivas y afectivas para la resolución pacífica y creativa de conflictos cotidianos en el entorno inmediato (escolar, familiar o social). Esto integra el fortalecimiento de la autoestima, el manejo del estrés y las emociones, la toma consciente de decisiones y, especialmente, el desarrollo de una comunicación de tipo asertiva.",
+      "ejemplo_local": "Paso 1: Frente a una situación conflictiva en un trabajo de equipo, tómate un momento para respirar y regular el enojo (manejo de emociones). Paso 2: Identifica el problema central sin culpar a otros. Paso 3: Comunica tu punto de vista de forma clara, directa y respetuosa (asertividad) proponiendo una solución donde todos ganen.",
+      "errores_comunes": "Confundir la asertividad con la agresividad al imponer ideas a la fuerza, o con la pasividad al quedarse callado y aceptar situaciones injustas con tal de evitar discusiones.",
+      "guia_emergencia": "Para resolver problemas necesitas controlar tu enojo y estrés, pensar de manera creativa y aplicar la asertividad: decir lo que sientes y necesitas claramente, respetando a los demás."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuáles son las etapas del ciclo vital humano mencionadas en el programa de estudio?",
+      "respuesta_local": "Concepción, recién nacido, infancia, adolescencia, adultez, vejez y muerte.",
+      "respuesta_ia": "Las etapas del ciclo vital son la concepción, recién nacido, infancia, adolescencia, adultez, vejez y muerte. Cada una de ellas conlleva cambios físicos, sociales y emocionales que definen la madurez de la persona."
+    },
+    {
+      "pregunta": "¿Cómo influye la escuela en la construcción de la identidad del estudiante de nivel medio superior?",
+      "respuesta_local": "Actúa como un espacio formador de valores, promueve la convivencia social y genera pertenencia (como la identidad politécnica).",
+      "respuesta_ia": "La escuela conforma un espacio inmediato donde se aprenden valores, se interactúa con pares y se desarrollan roles sociales. En el IPN, fomenta además la 'identidad politécnica', la cual aporta un sentido de pertenencia y compromiso social que guía el proyecto de vida del adolescente."
+    },
+    {
+      "pregunta": "Si un estudiante asocia sus vivencias actuales con la teoría de la adolescencia para escribir su propia autobiografía, ¿qué proceso está realizando?",
+      "respuesta_local": "Un proceso de autoanálisis, introspección y vinculación teórico-práctica para consolidar su identidad.",
+      "respuesta_ia": "Está realizando un ejercicio de introspección y análisis comparativo. Conecta los conceptos teóricos de la adolescencia con sus propias experiencias vitales familiares, escolares y personales, facilitando de forma estructurada el reconocimiento de su identidad."
+    },
+    {
+      "pregunta": "¿Cómo se relaciona la teoría de las inteligencias múltiples con el desarrollo de habilidades sociales?",
+      "respuesta_local": "Permite identificar qué capacidades cognitivas y afectivas individuales (como la inteligencia interpersonal) favorecen nuestras relaciones sociales.",
+      "respuesta_ia": "La teoría de las inteligencias múltiples demuestra que poseemos distintas capacidades. Al identificar inteligencias como la interpersonal (entender a otros) o la intrapersonal (entenderse a sí mismo), el estudiante puede utilizarlas como herramientas para fortalecer y optimizar sus habilidades sociales cotidianas."
+    },
+    {
+      "pregunta": "¿Qué herramienta metodológica del curso sirve para diagnosticar debilidades, amenazas, fortalezas y oportunidades?",
+      "respuesta_local": "La matriz de análisis FODA personal.",
+      "respuesta_ia": "Es el análisis FODA personal. Permite un autodiagnóstico integral donde el estudiante evalúa sus factores internos (Fortalezas y Debilidades) y del entorno externo (Oportunidades y Amenazas) para orientar su desarrollo individual."
+    },
+    {
+      "pregunta": "Si eres muy empático pero te cuesta trabajo organizar tus tiempos de estudio, ¿cómo aplicarías el FODA?",
+      "respuesta_local": "Tu empatía es una Fortaleza y la desorganización una Debilidad; puedes usar tu empatía para pedir apoyo y técnicas a otros para mejorar tu organización.",
+      "respuesta_ia": "La empatía se clasifica como una Fortaleza (inteligencia interpersonal) y la desorganización como una Debilidad. Una estrategia FODA sería apoyarte en tu fortaleza social para trabajar colaborativamente con compañeros organizados, aprendiendo de sus técnicas de estudio y convirtiendo tu debilidad en un área de mejora."
+    },
+    {
+      "pregunta": "¿En qué se diferencia la comunicación asertiva de la comunicación pasiva y la agresiva?",
+      "respuesta_local": "La asertiva expresa ideas de forma clara y respetuosa; la pasiva se calla por temor y la agresiva impone su opinión con hostilidad.",
+      "respuesta_ia": "La comunicación asertiva equilibra el respeto por uno mismo y por los demás, expresando necesidades sin agredir. La pasiva evita el conflicto sacrificando los propios derechos, y la agresiva busca imponer opiniones menospreciando y violentando los derechos ajenos."
+    },
+    {
+      "pregunta": "¿Cuáles son algunas herramientas clave para la resolución de conflictos en el entorno inmediato según el programa?",
+      "respuesta_local": "El manejo de emociones y estrés, la autoestima, el pensamiento crítico y la toma de decisiones asertiva.",
+      "respuesta_ia": "El programa señala que para solucionar problemas se requiere del desarrollo de la autoestima, la asertividad, técnicas para regular el estrés y las emociones, el pensamiento crítico y creativo, y un fuerte sentido de ética en la toma de decisiones."
+    },
+    {
+      "pregunta": "Un compañero de equipo no entregó su parte del proyecto escolar y estás muy enojado. ¿Cuál sería una respuesta asertiva en esta situación?",
+      "respuesta_local": "Manejar tu enojo, hablar en privado con él, explicar el impacto de su falta en el equipo y buscar una solución justa juntos.",
+      "respuesta_ia": "Primero, se deben calmar las emociones (manejo de estrés). Luego, hablar directamente con el compañero de forma clara y sin insultar: 'Me preocupa que no entregaras tu parte porque afecta nuestra calificación común. ¿Hubo algún problema? Necesitamos ver cómo resolverlo hoy para no perder el trabajo'. Esto busca solucionar el problema de manera respetuosa y colaborativa."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

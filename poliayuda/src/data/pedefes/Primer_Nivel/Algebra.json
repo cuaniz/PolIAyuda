@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Jerarquía de Operaciones y Leyes de los Signos",
+      "contenido_local": "Conjunto de reglas que dictan el orden preciso para resolver operaciones en una expresión matemática (paréntesis, exponentes, multiplicación/división, suma/resta) y el comportamiento de los signos positivos y negativos.",
+      "ejemplo_local": "Para resolver -5 + 3 * (8 - 5) / 3:\n1. Paréntesis: 8 - 5 = 3 (la expresión queda: -5 + 3 * 3 / 3)\n2. Multiplicación (izq. a der.): 3 * 3 = 9 (la expresión queda: -5 + 9 / 3)\n3. División (izq. a der.): 9 / 3 = 3 (la expresión queda: -5 + 3)\n4. Suma: -5 + 3 = -2.",
+      "errores_comunes": "Resolver operaciones de izquierda a derecha sin jerarquizar (ej. sumar antes de multiplicar). Confundir leyes de multiplicación con las de suma (ej. pensar que -4 - 3 da +7 porque 'menos por menos es más').",
+      "guia_emergencia": "Usa PEMDAS: Paréntesis, Exponentes, Multiplicación y División (misma prioridad, de izq. a der.), Adición y Sustracción (misma prioridad, de izq. a der.). Multiplicación: signos iguales da (+), diferentes da (-)."
+    },
+    {
+      "nombre": "Productos Notables y Factorización",
+      "contenido_local": "Los productos notables son multiplicaciones con reglas algebraicas fijas que permiten obtener el resultado por simple inspección. La factorización es el proceso inverso, consistente en reescribir una expresión algebraica como el producto de sus factores.",
+      "ejemplo_local": "Desarrollar el binomio al cuadrado (x + 3)^2:\n1. Cuadrado del primero: x^2\n2. Doble del primero por el segundo: 2 * x * 3 = 6x\n3. Cuadrado del segundo: 3^2 = 9\nResultado: x^2 + 6x + 9.\nPara factorizar este trinomio cuadrado perfecto de regreso: extrae raíces de x^2 (que es x) y de 9 (que es 3), dando: (x + 3)^2.",
+      "errores_comunes": "Olvidar el término medio en un binomio al cuadrado (ej. escribir que (x+3)^2 es x^2 + 9). Confundir binomios conjugados con el desarrollo de un binomio al cuadrado.",
+      "guia_emergencia": "Binomio al cuadrado = cuadrado del primero, más/menos doble del primero por el segundo, más cuadrado del segundo. Diferencia de cuadrados (a^2 - b^2) se factoriza como binomios conjugados: (a - b)(a + b)."
+    },
+    {
+      "nombre": "Sistemas de Ecuaciones Lineales (2x2)",
+      "contenido_local": "Conjunto de dos ecuaciones de primer grado con dos incógnitas. El objetivo es hallar los valores de las variables que satisfacen simultáneamente ambas ecuaciones mediante métodos analíticos (suma y resta, sustitución, igualación, determinantes) o gráficos.",
+      "ejemplo_local": "Resolver por método de suma y resta:\nEcuación 1: x + y = 5\nEcuación 2: x - y = 1\n1. Sumar ambas ecuaciones de forma vertical para eliminar la 'y': (x + x) + (y - y) = 5 + 1 => 2x = 6.\n2. Despejar x: x = 6 / 2 = 3.\n3. Sustituir x en la primera ecuación: 3 + y = 5 => y = 5 - 3 = 2.\nSolución: x = 3, y = 2.",
+      "errores_comunes": "Olvidar multiplicar todos los términos de la ecuación (incluyendo el término independiente) al aplicar el método de reducción. Cometer errores de signos al despejar o sustituir valores.",
+      "guia_emergencia": "Para reducción: multiplica una ecuación para que una variable tenga el mismo coeficiente pero con signo opuesto en la otra ecuación. Suma ambas ecuaciones para eliminar esa variable, resuelve la otra y sustituye."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es el orden correcto de las operaciones según la jerarquía establecida?",
+      "respuesta_local": "1. Paréntesis y signos de agrupación. 2. Exponentes y raíces. 3. Multiplicaciones y divisiones (de izquierda a derecha). 4. Sumas y restas (de izquierda a derecha).",
+      "respuesta_ia": "El orden jerárquico correcto se rige por la regla PEMDAS: primero se resuelven los Paréntesis u otros signos de agrupación; segundo se evalúan los Exponentes y raíces; en tercer lugar las Multiplicaciones y Divisiones de izquierda a derecha según aparezcan; y por último las Adiciones y Sustracciones de izquierda a derecha. Esto garantiza que cualquier expresión matemática se resuelva de manera unívoca."
+    },
+    {
+      "pregunta": "Resuelve la siguiente operación aplicando la jerarquía y leyes de signos: 12 - 4 * (2 - 5) + 8 / (-2).",
+      "respuesta_local": "El resultado es 20. Pasos: 1) Paréntesis: 2-5 = -3. 2) Multiplicación: -4 * -3 = 12. 3) División: 8 / -2 = -4. 4) Sumas/restas: 12 + 12 - 4 = 20.",
+      "respuesta_ia": "Para resolver 12 - 4 * (2 - 5) + 8 / (-2), seguimos la jerarquía de operaciones paso a paso:\n1. Resolver paréntesis: (2 - 5) = -3. La expresión queda: 12 - 4 * (-3) + 8 / (-2).\n2. Multiplicaciones y divisiones de izquierda a derecha:\n   - Multiplicación: -4 * (-3) = +12 (menos por menos da más).\n   - División: 8 / (-2) = -4 (más entre menos da menos).\n   La expresión se simplifica a: 12 + 12 - 4.\n3. Sumas y restas: 12 + 12 = 24, y luego 24 - 4 = 20."
+    },
+    {
+      "pregunta": "Un jugador de un juego de mesa tiene -50 puntos, luego triplica su puntuación y finalmente recibe un bono de 20 puntos. ¿Cuál es su puntuación final?",
+      "respuesta_local": "Su puntuación final es de -130 puntos. Expresión: (-50 * 3) + 20 = -150 + 20 = -130.",
+      "respuesta_ia": "La situación se modela con la expresión aritmética: (-50 * 3) + 20. Siguiendo la jerarquía de operaciones, resolvemos primero la multiplicación: -50 multiplicado por 3 nos da -150 (por ley de signos de la multiplicación, un negativo por un positivo resulta en un negativo). Luego sumamos el bono de 20 puntos: -150 + 20. Al sumar números con signos opuestos, se restan sus valores absolutos (150 - 20 = 130) y se conserva el signo del número con mayor valor absoluto (negativo), dando como resultado final -130 puntos."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre un binomio al cuadrado y binomios conjugados en cuanto a sus resultados?",
+      "respuesta_local": "Un binomio al cuadrado produce un Trinomio Cuadrado Perfecto (tres términos). Los binomios conjugados producen una Diferencia de Cuadrados (dos términos).",
+      "respuesta_ia": "La diferencia radica en sus estructuras de desarrollo. Un binomio al cuadrado, como (a + b)^2, genera un Trinomio Cuadrado Perfecto de la forma a^2 + 2ab + b^2, conservando el término medio que representa el doble producto de sus componentes. En cambio, los binomios conjugados (a + b)(a - b) cancelan los términos del medio al realizar la multiplicación distributiva, dando como resultado simplificado únicamente una diferencia de cuadrados de la forma a^2 - b^2."
+    },
+    {
+      "pregunta": "Desarrolla el binomio al cuadrado (2x - 5)^2 y factoriza la diferencia de cuadrados 9x^2 - 16.",
+      "respuesta_local": "Desarrollo: 4x^2 - 20x + 25. Factorización: (3x - 4)(3x + 4).",
+      "respuesta_ia": "1. Para desarrollar (2x - 5)^2 aplicamos la regla (a - b)^2 = a^2 - 2ab + b^2:\n   - Cuadrado del primero: (2x)^2 = 4x^2\n   - Doble del primero por el segundo: -2 * (2x) * (5) = -20x\n   - Cuadrado del segundo: (-5)^2 = 25\n   El resultado es 4x^2 - 20x + 25.\n2. Para factorizar 9x^2 - 16 sacamos raíces cuadradas de ambos términos:\n   - Raíz de 9x^2 es 3x\n   - Raíz de 16 es 4\n   Escribimos el producto de la suma por la diferencia de estas raíces: (3x - 4)(3x + 4)."
+    },
+    {
+      "pregunta": "Un terreno cuadrado mide x metros de lado. Si aumentamos su ancho en 3 metros y reducimos su largo en 3 metros, ¿cuál es la expresión de su nueva área?",
+      "respuesta_local": "La nueva área se expresa como (x + 3)(x - 3) = x^2 - 9 metros cuadrados.",
+      "respuesta_ia": "Las nuevas dimensiones del terreno rectangular serán (x + 3) de ancho y (x - 3) de largo. El área de un rectángulo se obtiene multiplicando su base por su altura: Área = (x + 3)(x - 3). Dado que este producto representa binomios conjugados, se resuelve directamente elevando al cuadrado cada término y restándolos (diferencia de cuadrados): x^2 - 3^2, lo que resulta en x^2 - 9 metros cuadrados."
+    },
+    {
+      "pregunta": "¿Qué significa geométricamente que un sistema de ecuaciones de 2x2 tenga una solución única?",
+      "respuesta_local": "Significa que las dos rectas representadas por las ecuaciones se cruzan en un solo punto en el plano cartesiano.",
+      "respuesta_ia": "En términos geométricos, cada ecuación lineal de dos variables en un sistema de 2x2 representa una línea recta en el plano cartesiano. Si el sistema posee una solución única (sistema consistente determinado), esto indica que las dos rectas tienen pendientes diferentes y se intersectan exactamente en un único punto. Las coordenadas de dicho punto (x, y) representan los valores que satisfacen simultáneamente a ambas ecuaciones del sistema."
+    },
+    {
+      "pregunta": "Resuelve el siguiente sistema de ecuaciones por el método de reducción: 2x + 3y = 12 y x - y = 1.",
+      "respuesta_local": "Solución: x = 3, y = 2. Pasos: Multiplicar la segunda por 3 (3x - 3y = 3), sumarla a la primera (5x = 15 => x = 3) y sustituir x en la segunda para hallar y = 2.",
+      "respuesta_ia": "Para resolver el sistema por reducción:\n1) 2x + 3y = 12\n2) x - y = 1\nMultiplicamos la ecuación (2) por 3 para igualar los coeficientes de y: 3(x - y) = 3(1) => 3x - 3y = 3.\nSumamos de forma vertical con la ecuación (1):\n   (2x + 3y) + (3x - 3y) = 12 + 3\n   5x = 15 => x = 15 / 5 = 3.\nSustituimos x = 3 en la ecuación (2):\n   3 - y = 1 => -y = 1 - 3 => -y = -2 => y = 2.\nLa solución única es (3, 2)."
+    },
+    {
+      "pregunta": "En una cafetería, 2 refrescos y 3 bolsas de papas cuestan $55 pesos. Si 1 refresco y 1 bolsa de papas cuestan $22 pesos, ¿cuál es el precio de cada producto?",
+      "respuesta_local": "El refresco cuesta $11 pesos y la bolsa de papas cuesta $11 pesos.",
+      "respuesta_ia": "Modelamos el problema definiendo r = precio de refresco, p = precio de papas.\nSistema de ecuaciones:\n1) 2r + 3p = 55\n2) r + p = 22\nDespejamos r de (2): r = 22 - p.\nSustituimos en (1):\n2(22 - p) + 3p = 55\n44 - 2p + 3p = 55\n44 + p = 55 => p = 55 - 44 = 11 pesos.\nSustituimos el valor de p en el despeje de r: r = 22 - 11 = 11 pesos. Ambos productos cuestan $11 pesos cada uno."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

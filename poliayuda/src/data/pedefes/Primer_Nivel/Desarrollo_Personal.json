@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "El Ser Biopsicosocial y la Pirámide de Maslow",
+      "contenido_local": "El ser humano es un ente integral compuesto por tres dimensiones interconectadas: la biológica (cuerpo y salud), la psicológica (mente, emociones y autoestima) y la social (relaciones y cultura). Para comprender y clasificar nuestras necesidades, utilizamos la Pirámide de Maslow, que las jerarquiza desde las más básicas de supervivencia hasta las más elevadas de autorrealización personal.",
+      "ejemplo_local": "Paso 1: Identificar una necesidad física actual, como tener hambre o cansancio (fisiológica). Paso 2: Identificar una necesidad de seguridad, como contar con un entorno escolar donde te sientas seguro. Paso 3: Identificar una necesidad social, como integrarse a un grupo de amigos en el salón de clases. Paso 4: Ordenar estas necesidades en la pirámide para entender qué nivel requiere atención prioritaria antes de enfocarte en metas altas como la autorrealización.",
+      "errores_comunes": "Creer que la Pirámide de Maslow es un orden rígido e inamovible donde no se puede avanzar a un nivel superior si el anterior no está cubierto al 100%. También es común confundir las necesidades de estima (autoestima y reconocimiento) con las necesidades sociales (pertenencia e integración).",
+      "guia_emergencia": "En corto: Eres un todo integrado (cuerpo, mente y sociedad). Usa la pirámide de Maslow para poner en orden tus prioridades, partiendo desde sobrevivir (comer, dormir, seguridad) hasta realizarte como persona (estudiar, lograr metas)."
+    },
+    {
+      "nombre": "Proyecto de Vida y Análisis FODA",
+      "contenido_local": "Un proyecto de vida es la planeación estratégica de las metas que deseas alcanzar en el futuro, definiendo tu visión (a dónde quieres llegar) y tu misión (quién eres hoy y qué haces). La matriz FODA (Fortalezas, Oportunidades, Debilidades y Amenazas) es la herramienta idónea para este proceso, ya que te permite diagnosticar de forma realista tus factores internos (propios) y los externos (de tu entorno).",
+      "ejemplo_local": "Paso 1: Define tu misión actual (ej. 'Soy un estudiante comprometido de bachillerato tecnológico en el IPN'). Paso 2: Anota tus Fortalezas (ej. facilidad para las matemáticas) y Debilidades (ej. postergar el estudio) - factores internos. Paso 3: Anota tus Oportunidades (ej. becas escolares disponibles) y Amenazas (ej. transporte público lento) - factores externos. Paso 4: Diseña acciones concretas para usar tus fortalezas contra las amenazas y corregir tus debilidades apoyándote en las oportunidades.",
+      "errores_comunes": "Clasificar problemas o limitaciones personales (como la impuntualidad) como amenazas externas en lugar de debilidades internas, o bien, confundir la visión (la aspiración ideal del futuro) con la misión (el propósito o labor en el presente).",
+      "guia_emergencia": "En corto: El FODA es tu radiografía para planear el futuro. Tus Fortalezas y Debilidades son tuyas (internas); las Oportunidades y Amenazas vienen del entorno escolar o familiar (externas). Úsalas para trazar metas realistas."
+    },
+    {
+      "nombre": "Comunicación Asertiva y Toma de Decisiones",
+      "contenido_local": "La comunicación asertiva es la habilidad para expresar tus opiniones, sentimientos y necesidades de manera directa, honesta y oportuna, manteniendo el respeto hacia los demás. Es el punto de equilibrio ideal que evita caer en conductas pasivas (callar y dejar que otros decidan) o conductas agresivas (imponer las ideas propias ofendiendo a los demás). Es clave para la autogestión en la escuela y en la vida personal.",
+      "ejemplo_local": "Paso 1: Identifica un conflicto de equipo (un compañero no entregó su parte del trabajo). Paso 2: Evita la respuesta pasiva (hacer su parte y guardar rencor) y la agresiva (gritarle o insultarlo). Paso 3: Aplica asertividad en primera persona: 'Me siento preocupado porque la falta de tu entrega pone en riesgo la calificación del equipo; me gustaría que nos expliques qué pasó para acordar una solución asertiva antes de mañana'.",
+      "errores_comunes": "Confundir asertividad con 'sincericidio' (decir todo lo que se piensa de forma hiriente y sin empatía, lo cual es agresividad) o pensar que ser empático requiere someterse de manera pasiva a los deseos de los demás.",
+      "guia_emergencia": "En corto: Ser asertivo es hablar con la verdad y defender tus derechos de manera pacífica pero firme, sin dejarte pisotear (pasivo) ni pasar por encima de los derechos de los demás (agresivo)."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Qué dimensiones componen al 'yo integral' según la perspectiva biopsicosocial?",
+      "respuesta_local": "El yo integral se compone de tres dimensiones fundamentales: la biológica (cuerpo y salud física), la psicológica (mente, emociones y autoestima) y la social (relaciones interpersonales, familia y cultura).",
+      "respuesta_ia": "De acuerdo con el enfoque holístico de la Unidad Didáctica 1 de Desarrollo Personal del IPN, el 'yo integral' se comprende a través de tres dimensiones interconectadas: la Biológica (genética, fisiología y cuidado del cuerpo), la Psicológica (procesos cognitivos, regulación emocional, valores y autoconcepto) y la Social (el impacto de la familia, amigos, la escuela y la cultura). La salud o bienestar completo del estudiante depende de que exista un equilibrio armonioso entre estas tres dimensiones."
+    },
+    {
+      "pregunta": "Según la jerarquía de Maslow, ¿cuál es el orden correcto de las necesidades humanas de la base a la cúspide?",
+      "respuesta_local": "El orden ascendente es: 1. Fisiológicas (comer, dormir), 2. Seguridad (protección, empleo), 3. Sociales (afiliación, amistad), 4. Estima (reconocimiento, respeto) y 5. Autorrealización (desarrollo personal).",
+      "respuesta_ia": "La jerarquía de Abraham Maslow sitúa en la base las necesidades fisiológicas (básicas para vivir). En el segundo nivel están las necesidades de seguridad (física, económica, salud). El tercer nivel corresponde a las necesidades sociales o de afiliación (amistad y afecto). El cuarto nivel representa las necesidades de estima y reconocimiento (tanto propio como de terceros). En la cúspide se encuentra la autorrealización, que es el logro de aspiraciones personales y el pleno desarrollo de capacidades individuales mediante un proceso de crecimiento continuo."
+    },
+    {
+      "pregunta": "¿Cómo se puede aplicar el modelo biopsicosocial para analizar el estrés de un estudiante durante los exámenes?",
+      "respuesta_local": "Se analiza dividiendo el estrés en: efectos biológicos (dolor de cabeza, insomnio), psicológicos (ansiedad, frustración) y sociales (discusiones familiares o aislamiento de amigos).",
+      "respuesta_ia": "Para aplicar el modelo biopsicosocial al estrés por exámenes, un estudiante debe examinar tres frentes: En lo biológico, evaluar síntomas físicos como dolores de estómago, fatiga crónica o falta de sueño. En lo psicológico, monitorear pensamientos negativos, autocrítica severa o sentimientos de pánico. En lo social, observar conductas de aislamiento social o irritabilidad con la familia y compañeros. La solución requiere atender las tres áreas de forma coordinada (dormir bien, mejorar la autovaloración y apoyarse de su red de amigos)."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre los factores internos y externos dentro de la matriz de análisis FODA?",
+      "respuesta_local": "Los factores internos corresponden a tus Fortalezas y Debilidades (dependen directamente de ti), mientras que los factores externos abarcan Oportunidades y Amenazas (situaciones del entorno que no puedes controlar directamente).",
+      "respuesta_ia": "En la matriz FODA para el diseño del proyecto de vida, los factores internos (Fortalezas y Debilidades) corresponden al autodiagnóstico del estudiante: sus hábitos, conocimientos, disciplina y áreas de mejora personal sobre las que tiene control directo. En contraste, los factores externos (Oportunidades y Amenazas) se derivan del contexto escolar, social, político y económico (como la oferta de becas del IPN o la alta competencia para ingresar al nivel superior), los cuales el estudiante no puede controlar pero debe prever en su planeación."
+    },
+    {
+      "pregunta": "¿Qué componentes integran la planeación estratégica personal para elaborar un proyecto de vida?",
+      "respuesta_local": "Los componentes clave son: el análisis FODA personal, la definición de visión y misión, el establecimiento de metas y objetivos medibles, y el uso de herramientas de organización del tiempo como agendas.",
+      "respuesta_ia": "La planeación estratégica del proyecto de vida en la Unidad Didáctica 2 requiere seguir un proceso formal que inicia con el análisis FODA para determinar el estado actual del estudiante. A partir de ahí, se definen la visión (hacia dónde se proyecta el estudiante) y la misión (su labor presente). Esta proyección se traduce en metas de corto, mediano y largo plazo que deben ser realistas, cuantificables y acompañadas de estrategias concretas y una agenda organizada en tiempo real para evaluar su cumplimiento constante."
+    },
+    {
+      "pregunta": "Si un estudiante del IPN tiene dificultades para aprobar física y quiere ingresar a una ingeniería, ¿cómo lo analizaría en su FODA?",
+      "respuesta_local": "Fortaleza: Gusto por la tecnología. Debilidad: Deficiencias en bases de física. Oportunidad: Asesorías gratuitas en su escuela. Amenaza: Alto puntaje de ingreso para la carrera deseada.",
+      "respuesta_ia": "El análisis FODA para este caso se estructuraría de la siguiente manera: Como Debilidad (interna), el estudiante reconoce sus deficiencias específicas en las asignaturas de física. Como Fortaleza (interna), puede identificar su constancia o interés en las ciencias exactas. Como Oportunidad (externa), identificará las asesorías académicas o círculos de estudio que ofrece el plantel del IPN. Como Amenaza (externa), el elevado porcentaje de aciertos requeridos por el IPN para ingresar a esa carrera específica. Con este diagnóstico, el plan estratégico consistirá en emplear sus fortalezas y oportunidades (asistir a asesorías) para erradicar su debilidad interna antes del examen."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia de actitud en una conversación asertiva frente a una pasiva y una agresiva?",
+      "respuesta_local": "La actitud asertiva busca expresarse de forma honesta y con respeto. La pasiva calla por temor al conflicto o baja autoestima. La agresiva busca imponer sus ideas gritando u ofendiendo.",
+      "respuesta_ia": "En una conversación, el estilo pasivo se caracteriza por la sumisión, el silencio o la incapacidad de decir 'no' debido al miedo de desagradar. El estilo agresivo recurre a los reproches, gritos, intimidación o ironías para imponer el criterio personal sin escuchar. En cambio, el estilo asertivo implica expresar opiniones y emociones de manera abierta, calmada y constructiva, estableciendo límites claros pero manteniendo una escucha activa y empática hacia el interlocutor para buscar el bien común."
+    },
+    {
+      "pregunta": "¿Por qué es indispensable la autoevaluación periódica en el proceso autogestivo del estudiante?",
+      "respuesta_local": "Porque permite medir el avance real de sus metas, detectar errores en los hábitos de estudio y ajustar sus estrategias para lograr la mejora continua.",
+      "respuesta_ia": "La autogestión requiere que el estudiante se convierta en el administrador de su propia formación y proyecto de vida. La autoevaluación constante actúa como una auditoría interna; sin ella, es imposible percatarse a tiempo de si las estrategias diarias (como los hábitos de estudio o la organización de agenda) son efectivas o si se está perdiendo el rumbo de los objetivos. Permite la retroalimentación, la autocrítica constructiva y la corrección de fallas para garantizar la mejora continua."
+    },
+    {
+      "pregunta": "En un trabajo de equipo escolar donde nadie asume compromisos, ¿cómo debe actuar un líder asertivo?",
+      "respuesta_local": "Debe convocar a una junta corta, plantear el problema de manera directa sin acusaciones personales y proponer que el equipo colabore en una repartición equitativa de las tareas con plazos específicos.",
+      "respuesta_ia": "Un líder asertivo evitaría la agresión (asumir todo el control y regañar a los demás) y la pasividad (hacer todo el trabajo solo en silencio por miedo a discutir). En cambio, aplicará comunicación asertiva: reunirá brevemente al equipo y usará mensajes claros en primera persona, por ejemplo: 'He notado que aún no hemos asignado las actividades para la entrega final y el tiempo apremia. Propongo que hagamos una lista de las tareas pendientes en este momento y nos comprometamos a dividirlas de manera justa para que todos aportemos por igual. ¿Les parece bien?'."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

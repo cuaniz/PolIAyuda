@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.ios/
+.android/
+ios/
+android/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+.env*.local
+**/local.settings.json
+!**/local.settings.example.json
+**/*.pem
+**/*.key
+**/*.p8
+**/*.p12
+**/*.jks
+**/*.mobileprovision
+
+# Databases and generated local state
+*.db
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
+
+# Logs and temporary files
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+*.tmp
+*.bak
+*.orig.*
+.DS_Store
+
+# Local agent/tool caches
+.atl/
+.codex/
+.claude/

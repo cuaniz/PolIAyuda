@@ -1,0 +1,56 @@
+{
+  "topics": [
+    {
+      "nombre": "La Revolución Mexicana y la conformación del Estado",
+      "contenido_local": "Este tema abarca la crisis del Porfiriato y los eventos de la Revolución Mexicana. Explica cómo la lucha armada transformó las estructuras sociales y políticas, dando paso al proceso de institucionalización del Estado mexicano entre 1920 y 1940.",
+      "ejemplo_local": "1. Identificar las causas de la Revolución. 2. Analizar las ideologías de los bandos en conflicto. 3. Relacionar estos cambios con la creación de instituciones posrevolucionarias.",
+      "errores_comunes": "Confundir las causas sociales con los intereses políticos individuales y omitir la conexión entre la lucha armada y la posterior reconstrucción institucional.",
+      "guia_emergencia": "Es el paso del Porfiriato a un nuevo sistema político mexicano a través de la lucha armada y la creación de instituciones estables tras 1920."
+    },
+    {
+      "nombre": "Desarrollo y crisis del Estado benefactor (1940-1982)",
+      "contenido_local": "Periodo caracterizado por el 'Milagro Mexicano', un modelo económico de desarrollo industrial bajo el control del Estado. Analiza cómo este modelo entra en crisis debido a factores internos y globales, impactando en las organizaciones sociales y los conflictos políticos.",
+      "ejemplo_local": "1. Analizar el papel de las organizaciones sociales ante decisiones estatales. 2. Evaluar las repercusiones de los movimientos sociales de la época en el contexto nacional.",
+      "errores_comunes": "No distinguir adecuadamente entre el crecimiento económico industrial y las causas de la crisis final del modelo en los años 80.",
+      "guia_emergencia": "Etapa de auge industrial impulsado por el Estado, que termina en crisis social y económica al agotarse el modelo frente a las presiones externas e internas."
+    },
+    {
+      "nombre": "Neoliberalismo en México (1982-Actualidad)",
+      "contenido_local": "Se enfoca en la adopción del modelo neoliberal, la apertura comercial y la integración de México en la globalización. Estudia cómo estas políticas económicas han modificado la estructura social y política desde 1982 hasta hoy.",
+      "ejemplo_local": "1. Identificar características principales del modelo neoliberal. 2. Contrastar sus impactos positivos y negativos en la vida cotidiana de la población mexicana actual.",
+      "errores_comunes": "Generalizar el impacto del neoliberalismo sin analizar datos concretos o ejemplos específicos de sus consecuencias sociales y políticas.",
+      "guia_emergencia": "Cambio de modelo hacia la apertura económica global y libre mercado, transformando la estructura política y económica de México desde 1982."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Qué proceso permitió la consolidación del Estado mexicano después de 1920?",
+      "respuesta_local": "La institucionalización, que transformó la lucha armada en leyes e instituciones estables.",
+      "respuesta_ia": "Tras la etapa crítica de la Revolución, el Estado mexicano inició un periodo de institucionalización. Esto significó pasar de la lucha armada a la creación de organismos políticos, legales y sociales (como la creación de partidos y dependencias) que dieron orden y estructura a la vida nacional entre 1920 y 1940."
+    },
+    {
+      "pregunta": "¿Cuál fue el papel del Estado durante el periodo del 'Milagro Mexicano'?",
+      "respuesta_local": "El Estado fue el principal impulsor y regulador del desarrollo industrial.",
+      "respuesta_ia": "Durante el llamado 'Milagro Mexicano', el Estado actuó como un Estado benefactor. Diseñó y ejecutó políticas para promover la industria nacional, proteger la economía interna frente al exterior y asegurar un crecimiento constante, lo cual generó un periodo de estabilidad económica que eventualmente enfrentó crisis sociales y financieras."
+    },
+    {
+      "pregunta": "¿Cómo influye el Modelo Neoliberal en la globalización de México?",
+      "respuesta_local": "Facilita la apertura comercial y la integración del mercado mexicano al mundo.",
+      "respuesta_ia": "El Modelo Neoliberal en México, a partir de 1982, marca la transición hacia una economía de mercado abierta. Esto se traduce en la eliminación de barreras comerciales, la firma de tratados internacionales y la integración de México en los flujos financieros y productivos globales, lo que a su vez ha modificado las dinámicas de empleo, política social y bienestar en el país."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 1
+    },
+    {
+      "question_index": 2,
+      "topic_index": 2
+    }
+  ]
+}

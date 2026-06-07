@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Estructura Celular y Metabolismo",
+      "contenido_local": "Explicación de la célula como la unidad estructural y funcional de todos los seres vivos. Se analizan las diferencias fundamentales entre células procariotas (bacterias, sin núcleo definido) y eucariotas (animal y vegetal, con núcleo y organelos delimitados por membranas). Asimismo, se abordan los procesos metabólicos básicos: anabolismo (construcción de moléculas complejas con gasto de energía) y catabolismo (degradación de moléculas para liberar energía en forma de ATP).",
+      "ejemplo_local": "Comparación del metabolismo en acción: Cuando realizas ejercicio físico, tu cuerpo degrada el glucógeno almacenado en glucosa y luego en ATP para dar energía a tus músculos mediante la respiración celular aeróbica (proceso catabólico). Al comer, los nutrientes se reorganizan para construir nuevas proteínas musculares utilizando ATP (proceso anabólico).",
+      "errores_comunes": "Confundir anabolismo con catabolismo; creer que la respiración celular es un proceso exclusivo de los animales y olvidar que las plantas también respiran para obtener energía.",
+      "guia_emergencia": "En corto: La célula es la unidad de vida. Procariota = simple y sin núcleo; Eucariota = compleja con núcleo. El metabolismo es el motor: Anabolismo construye, Catabolismo rompe para dar energía."
+    },
+    {
+      "nombre": "Genética y Leyes de Mendel",
+      "contenido_local": "Estudio de los principios fundamentales de la herencia propuestos por Gregor Mendel. Incluye conceptos clave como genotipo (constitución genética interna representada por alelos dominantes o recesivos) y fenotipo (características físicas observables resultantes de la expresión genética). Se resuelven problemas de cruzas genéticas monohíbridas usando el cuadro de Punnett para predecir la proporción de los rasgos en la descendencia.",
+      "ejemplo_local": "Cruza monohíbrida de plantas de chícharo: Cruzamos una planta pura de semillas amarillas (AA, dominante) con una de semillas verdes (aa, recesiva). En la primera generación (F1), el 100% será heterocigoto con semillas amarillas (Aa). Al cruzar dos plantas F1 (Aa x Aa), la proporción de la segunda generación (F2) será 3/4 amarillas (75%) y 1/4 verdes (25%), con una proporción fenotípica de 3:1.",
+      "errores_comunes": "Confundir genotipo (letras como AA o Aa) con fenotipo (característica física visible); asumir incorrectamente que el rasgo dominante siempre es el más común o abundante en una población.",
+      "guia_emergencia": "En corto: La genética explica cómo heredamos rasgos. El genotipo es tu ADN interno (AA, Aa, aa). El fenotipo es lo físico (lo que se ve). El alelo dominante (A) siempre enmascara al recesivo (a)."
+    },
+    {
+      "nombre": "Ecosistemas y Flujo de Energía",
+      "contenido_local": "Análisis de las interacciones entre los componentes bióticos (seres vivos) y abióticos (luz solar, agua, suelo, temperatura) en un ecosistema. Se estudia el flujo unidireccional de la energía a través de los niveles tróficos (productores, consumidores y descomponedores) y la forma en que la materia se recicla continuamente mediante los ciclos biogeoquímicos (agua, carbono y nitrógeno).",
+      "ejemplo_local": "En un bosque, el pasto (productor) utiliza luz solar para hacer fotosíntesis. Un conejo (consumidor primario) come el pasto y asimila parte de esa energía. Un coyote (consumidor secundario) caza al conejo. Al morir el coyote, los hongos y bacterias del suelo (descomponedores) degradan sus restos orgánicos, liberando minerales que el pasto volverá a utilizar, cerrando el ciclo de la materia.",
+      "errores_comunes": "Pensar que la energía se recicla igual que la materia. La materia se recicla constantemente, pero la energía fluye en un solo sentido y se disipa en forma de calor no utilizable con cada nivel trófico que avanza.",
+      "guia_emergencia": "En corto: Un ecosistema une lo vivo (biótico) con lo físico (abiótico). La energía entra del Sol, pasa por la cadena alimenticia y se pierde como calor. La materia no se pierde, se recicla indefinidamente por los descomponedores."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la principal diferencia estructural entre una célula procariota y una célula eucariota?",
+      "respuesta_local": "Las procariotas no tienen un núcleo delimitado por una membrana, por lo que su ADN está disperso en el citoplasma, mientras que las eucariotas sí tienen un núcleo definido y organelos membranosos.",
+      "respuesta_ia": "La diferencia fundamental radica en la presencia de compartimentos internos. Las células procariotas (como las bacterias) son más simples, pequeñas y carecen de un núcleo verdadero y de organelos membranosos. Su ADN se encuentra libre en una región llamada nucleoide. Por el contrario, las células eucariotas (animales, vegetales, hongos) poseen un núcleo rodeado por una membrana nuclear que resguarda el material genético, además de organelos especializados como mitocondrias y cloroplastos."
+    },
+    {
+      "pregunta": "Si una célula vegetal está sintetizando proteínas a partir de aminoácidos individuales, ¿qué tipo de proceso metabólico realiza y por qué?",
+      "respuesta_local": "Realiza un proceso de anabolismo, porque está construyendo una molécula grande y compleja (proteína) a partir de bloques más simples (aminoácidos) consumiendo energía celular.",
+      "respuesta_ia": "Está llevando a cabo un proceso de anabolismo. La síntesis de proteínas es una vía metabólica constructiva en la que se unen aminoácidos (moléculas precursoras simples) para formar una macromolécula compleja (polipéptido o proteína). Este proceso requiere el aporte energético de moléculas de ATP, clasificándose como una reacción endergónica, característica central del metabolismo anabólico."
+    },
+    {
+      "pregunta": "Durante una práctica de laboratorio de Biología Básica, un estudiante observa una muestra de células al microscopio. ¿Qué estructuras exclusivas de la célula vegetal le permitirían distinguirla de una célula animal?",
+      "respuesta_local": "La presencia de una pared celular rígida externa, cloroplastos verdes encargados de la fotosíntesis y una vacuola central grande.",
+      "respuesta_ia": "El estudiante puede distinguir con certeza la célula vegetal identificando tres estructuras clave: 1) La pared celular, una cubierta exterior rígida hecha de celulosa que da forma geométrica definida a la célula; 2) Los cloroplastos, organelos fotosintéticos que contienen clorofila; y 3) Una gran vacuola central que almacena agua y desplaza al núcleo hacia la periferia celular, a diferencia de la célula animal que carece de pared y cloroplastos, y posee únicamente vacuolas pequeñas."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia fundamental entre el genotipo y el fenotipo de un organismo?",
+      "respuesta_local": "El genotipo es el conjunto de información genética interna heredada (representada por letras como AA, Aa, aa), mientras que el fenotipo es la manifestación física, química o visible de dicha información.",
+      "respuesta_ia": "El genotipo se refiere a la constitución genética total que posee un individuo para un rasgo específico, heredada de sus padres (por ejemplo, poseer el genotipo heterocigoto 'Aa'). El fenotipo es la manifestación física, anatómica, fisiológica o de comportamiento resultante de la expresión de ese genotipo en combinación con la influencia ambiental (por ejemplo, la manifestación del color de ojos café o la estatura)."
+    },
+    {
+      "pregunta": "De acuerdo con la Primera Ley de Mendel (Segregación), ¿qué sucede con los alelos para un rasgo durante la formación de gametos?",
+      "respuesta_local": "Los dos alelos se separan (segregan) durante la meiosis, de modo que cada gameto (óvulo o espermatozoide) recibe un único alelo para cada característica.",
+      "respuesta_ia": "La Ley de la Segregación establece que los factores hereditarios (alelos) que determinan una característica se separan de manera equitativa durante la división celular de la meiosis para la formación de las células sexuales (gametos). En consecuencia, un gameto transportará únicamente un alelo de cada par heredado, restableciéndose la condición diploide original cuando ocurra la fecundación."
+    },
+    {
+      "pregunta": "Si cruzamos dos plantas de chícharo heterocigotas con semillas amarillas (Aa x Aa), donde el color amarillo es dominante y el verde es recesivo, ¿cuál es la probabilidad de obtener plantas de chícharo con semillas verdes?",
+      "respuesta_local": "La probabilidad es del 25% (o 1 de cada 4 descendientes), correspondiente al genotipo homocigoto recesivo (aa).",
+      "respuesta_ia": "Al cruzar dos individuos heterocigotos (Aa x Aa), la segregación de sus alelos en un cuadro de Punnett arroja una proporción genotípica de 25% AA (homocigoto dominante), 50% Aa (heterocigoto) y 25% aa (homocigoto recesivo). Debido a que el alelo 'A' enmascara al alelo 'a', únicamente las plantas con genotipo recesivo 'aa' presentarán semillas verdes. Por lo tanto, la probabilidad fenotípica de obtener chícharos verdes es del 25% (proporción fenotípica clásica de 3:1)."
+    },
+    {
+      "pregunta": "¿Por qué la energía en un ecosistema fluye de manera unidireccional mientras que la materia fluye de manera cíclica?",
+      "respuesta_local": "Porque la energía solar que entra se va perdiendo gradualmente como calor no utilizable en cada transferencia trófica, mientras que la materia orgánica es reincorporada continuamente por los descomponedores.",
+      "respuesta_ia": "El flujo de energía es unidireccional porque entra al ecosistema desde una fuente inagotable externa (el Sol) y fluye a través de la cadena alimentaria, degradándose y perdiéndose en cada transferencia en forma de calor metabólico irrecuperable (segunda ley de la termodinámica). En cambio, la cantidad de elementos químicos en el planeta es limitada, por lo que la materia debe reciclarse cíclicamente a través de descomponedores (bacterias y hongos) que reintegran los nutrientes inorgánicos al suelo para que los productores inicien nuevamente el ciclo."
+    },
+    {
+      "pregunta": "¿En qué se diferencian los factores bióticos de los factores abióticos en un ecosistema?",
+      "respuesta_local": "Los factores bióticos son todos los componentes vivos del ecosistema (como plantas, animales y bacterias) y los abióticos son los elementos no vivos de su entorno físico (luz solar, temperatura, agua, suelo).",
+      "respuesta_ia": "Los factores bióticos conforman la biocenosis e incluyen a todos los seres vivos, sus interacciones y las adaptaciones que tienen entre sí dentro del hábitat (productores, consumidores y descomponedores). Los factores abióticos constituyen el biotopo, representando las condiciones fisicoquímicas del medio ambiente sin vida propia (temperatura, pH del suelo, humedad, salinidad, luz solar) que limitan y determinan el desarrollo y distribución geográfica de los factores bióticos."
+    },
+    {
+      "pregunta": "Si se eliminaran por completo los organismos descomponedores (hongos y bacterias) de un ecosistema, ¿cuál sería el impacto inmediato y a largo plazo en las plantas?",
+      "respuesta_local": "Inmediatamente se acumularía la materia orgánica muerta. A largo plazo, el suelo se quedaría sin nutrientes minerales y las plantas morirían por falta de recursos para hacer fotosíntesis.",
+      "respuesta_ia": "Los descomponedores son el eslabón final que recicla la materia orgánica. Inmediatamente después de su desaparición, la hojarasca, los desechos y los cadáveres de animales se acumularían sin descomponerse. A largo plazo, los elementos químicos esenciales (como nitrógeno y fósforo) quedarían atrapados en esa materia orgánica inerte, impidiendo el reabastecimiento de minerales en el suelo. Como consecuencia directa, las plantas perderían los nutrientes necesarios para su nutrición celular, deteniendo la fotosíntesis y provocando el colapso de toda la red trófica del ecosistema."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

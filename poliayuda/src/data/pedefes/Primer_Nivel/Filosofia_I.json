@@ -1,0 +1,110 @@
+{
+  "topics": [
+    {
+      "nombre": "Diferencia entre Ética, Moral y Moralidad",
+      "contenido_local": "La ética es la rama de la filosofía que reflexiona de manera teórica sobre el comportamiento humano y sus reglas. La moral es el conjunto práctico de normas, valores y costumbres que un grupo social acepta en un momento histórico determinado para guiar sus acciones. La moralidad, por su parte, es la puesta en práctica real de esas normas morales por parte de los individuos en su vida diaria.",
+      "ejemplo_local": "Cuando decides no hacer trampa en un examen porque consideras que es deshonesto, estás aplicando una norma 'moral'. Si te pones a pensar por qué la honestidad es importante para vivir en sociedad y de dónde surge esa regla, estás haciendo 'ética'. El hecho de entregar tu examen limpio y sin copiar en el momento real es la 'moralidad'.",
+      "errores_comunes": "Creer que ética y moral son exactamente lo mismo, o pensar que la ética es algo puramente personal e individual mientras que la moral es siempre colectiva y obligatoria.",
+      "guia_emergencia": "Ética es la teoría (estudiar y pensar las reglas), Moral es el reglamento (el código de conducta del grupo) y Moralidad es jugar limpio en la vida real (aplicar el reglamento)."
+    },
+    {
+      "nombre": "El Ser Humano como Sujeto Moral",
+      "contenido_local": "Un sujeto moral es aquel ser humano que posee la capacidad de decidir libremente entre el bien y el mal, asumiendo la total responsabilidad de sus decisiones y acciones. Para ser considerado un sujeto moral, el individuo debe actuar con plena conciencia y voluntad, distinguiendo las implicaciones sociales de sus actos.",
+      "ejemplo_local": "Si una mascota destruye un sillón, no se le puede juzgar moralmente porque actúa por instinto. En cambio, si un estudiante encuentra un teléfono celular olvidado en un salón de clases y decide devolverlo en lugar de quedárselo, está actuando de manera libre, racional y consciente, lo que lo define como un sujeto moral.",
+      "errores_comunes": "Pensar que un sujeto moral solo realiza actos buenos. El sujeto moral también puede cometer actos malos (inmorales), ya que sigue teniendo la libertad y conciencia de haber tomado esa decisión errónea.",
+      "guia_emergencia": "Eres un sujeto moral porque piensas lo que haces, tienes la libertad de elegir y te aguantas con las consecuencias de tus acciones."
+    },
+    {
+      "nombre": "Valores y Jerarquización (Axiología)",
+      "contenido_local": "La axiología es la rama filosófica que estudia la naturaleza y función de los valores. Los valores no valen por igual en cualquier situación; por ello, los seres humanos construyen escalas de valores, lo que se conoce como jerarquización, para priorizar ciertos principios éticos en momentos de dilemas o decisiones complejas.",
+      "ejemplo_local": "Imagina que un conductor debe llevar a una persona herida de gravedad al hospital y decide pasarse un semáforo en rojo con precaución. Aquí hay un conflicto entre dos valores: la legalidad/orden y la preservación de la vida. Al decidir avanzar, el conductor coloca la 'vida' por encima de la 'legalidad' en su jerarquía de valores.",
+      "errores_comunes": "Creer que la jerarquía de valores es la misma para todas las personas en todas las culturas o confundir los valores éticos (honestidad, respeto) con los materiales (dinero, posesiones).",
+      "guia_emergencia": "Axiología es el estudio de los valores. Jerarquizar es armar un 'top' de lo que consideras más importante en la vida para saber cómo decidir ante un problema."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuál es la principal diferencia de enfoque entre la ética y la moral?",
+      "respuesta_local": "La ética es la reflexión filosófica teórica sobre las normas, mientras que la moral es el conjunto práctico de reglas que rige a una sociedad.",
+      "respuesta_ia": "La diferencia radica en que la ética analiza de manera racional e intelectual los fundamentos del comportamiento humano (el porqué de las reglas), mientras que la moral establece las pautas concretas, costumbres y valores que un grupo social determina como correctos o incorrectos para regular su convivencia."
+    },
+    {
+      "pregunta": "¿De qué manera se manifiesta la moralidad en la vida de un estudiante?",
+      "respuesta_local": "Se manifiesta cuando el estudiante decide aplicar activamente valores cotidianos como la honestidad, el respeto y la puntualidad.",
+      "respuesta_ia": "La moralidad se expresa a través de los actos reales y cotidianos del estudiante. Cuando este decide no cometer plagio en una tarea, respeta las opiniones de sus compañeros en un debate o cuida las instalaciones del plantel, está concretando las normas morales de su comunidad escolar en hechos prácticos."
+    },
+    {
+      "pregunta": "Si las normas morales cambian con el tiempo y el lugar, ¿hablamos de ética o de moral?",
+      "respuesta_local": "Hablamos de la moral, ya que las costumbres y códigos sociales varían según el contexto histórico.",
+      "respuesta_ia": "Se trata de la moral. Los códigos morales son de carácter histórico y cultural; por ende, lo que una sociedad consideraba correcto hace cien años o en otra parte del mundo puede no serlo hoy. La ética, en cambio, busca estudiar esos cambios de manera crítica."
+    },
+    {
+      "pregunta": "¿Qué requisitos indispensables debe cumplir una persona para ser un sujeto moral?",
+      "respuesta_local": "Debe actuar con plena conciencia (saber lo que hace), libertad (poder elegir) y responsabilidad (asumir consecuencias).",
+      "respuesta_ia": "Los requisitos básicos son: conciencia moral (capacidad intelectual para distinguir lo correcto de lo incorrecto), libertad (facultad de elegir entre distintas opciones sin coacción externa) y responsabilidad (compromiso ético de responder por los resultados de sus decisiones)."
+    },
+    {
+      "pregunta": "¿Por qué las leyes jurídicas no siempre coinciden con los principios de un sujeto moral?",
+      "respuesta_local": "Porque una ley puede ser legal pero injusta o inmoral según la conciencia libre del individuo.",
+      "respuesta_ia": "Las leyes jurídicas están escritas y son obligatorias bajo amenaza de sanción del Estado (heteronomía), mientras que los principios del sujeto moral se rigen por la autonomía de la conciencia. Puede haber leyes que un sujeto moral considere injustas o dañinas para la dignidad humana, actuando de forma crítica ante ellas."
+    },
+    {
+      "pregunta": "¿En qué se diferencia el comportamiento de un animal del de un ser humano en el ámbito moral?",
+      "respuesta_local": "El animal actúa guiado por el instinto de supervivencia, mientras que el humano razona, elige libremente y responde por sus actos.",
+      "respuesta_ia": "El animal es amoral porque carece de capacidad de juicio racional y libertad de elección; sus actos responden a necesidades instintivas. El ser humano es moral debido a que tiene libre albedrío, puede reflexionar antes de actuar y es consciente de cómo sus elecciones repercuten en sí mismo y en los demás."
+    },
+    {
+      "pregunta": "¿Cuál es el propósito de la axiología dentro de la filosofía?",
+      "respuesta_local": "Estudiar el valor de las cosas, su origen y cómo los seres humanos clasificamos lo que es preferible o valioso.",
+      "respuesta_ia": "La axiología tiene como propósito analizar el origen, la naturaleza y los juicios que hacemos sobre los valores. Nos ayuda a comprender por qué valoramos ciertas conductas, objetos o ideas, si los valores existen por sí mismos o si son creados por el sujeto."
+    },
+    {
+      "pregunta": "¿Por qué es fundamental la jerarquización de valores para resolver un dilema ético?",
+      "respuesta_local": "Porque nos permite priorizar qué valor tiene más importancia social o humana frente a otro en situaciones de conflicto.",
+      "respuesta_ia": "Es fundamental porque en un dilema ético suelen entrar en confrontación dos o más valores deseables. Contar con una jerarquía nos permite racionalizar y justificar cuál de esos valores tiene una relevancia superior (por ejemplo, anteponer la vida humana a la propiedad material) para tomar la decisión más justa."
+    },
+    {
+      "pregunta": "¿Cómo influye el contexto social en la jerarquía de valores de una persona?",
+      "respuesta_local": "La familia, la escuela y el entorno cultural moldean los valores que consideramos prioritarios desde la infancia.",
+      "respuesta_ia": "El entorno social actúa como un agente moralizador clave. A través de la educación, las costumbres y las leyes, la sociedad promueve un determinado orden de prioridades éticas que asimilamos en nuestra escala personal de valores, la cual puede cambiar a medida que desarrollamos un pensamiento crítico autónomo."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 0
+    },
+    {
+      "question_index": 3,
+      "topic_index": 1
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 1
+    },
+    {
+      "question_index": 6,
+      "topic_index": 2
+    },
+    {
+      "question_index": 7,
+      "topic_index": 2
+    },
+    {
+      "question_index": 8,
+      "topic_index": 2
+    }
+  ]
+}

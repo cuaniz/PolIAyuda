@@ -1,0 +1,83 @@
+{
+  "topics": [
+    {
+      "nombre": "Proceso de toma de decisiones",
+      "contenido_local": "Es un proceso estructurado para elegir la mejor opción entre varias alternativas. Consta de pasos lógicos: definir el problema, buscar información, analizar alternativas, evaluar riesgos y consecuencias, y finalmente ejecutar la elección. Es fundamental para elegir especialidad técnica o resolver conflictos personales.",
+      "ejemplo_local": "1. Define qué quieres elegir (ej. especialidad técnica). 2. Investiga las opciones (carreras disponibles). 3. Analiza tus intereses y capacidades. 4. Evalúa pros y contras de cada opción. 5. Toma la decisión final basada en el análisis anterior.",
+      "errores_comunes": "Decidir basado solo en lo que dicen los amigos, ignorar los propios intereses, no investigar las consecuencias a largo plazo y decidir impulsivamente sin analizar la información.",
+      "guia_emergencia": "Para decidir: identifica qué necesitas elegir, investiga tus opciones, piensa qué pasará si eliges cada una, y elige la que mejor se alinee con lo que quieres lograr."
+    },
+    {
+      "nombre": "Relaciones interpersonales y sexualidad",
+      "contenido_local": "Las relaciones interpersonales sanas (amistad y noviazgo) se basan en el respeto mutuo, la comunicación clara y la responsabilidad compartida. La sexualidad es una dimensión integral que requiere conocer conceptos como sexo, género y diversidad, además de evaluar riesgos para practicar el autocuidado y prevención.",
+      "ejemplo_local": "En una relación de pareja: 1. Establecer límites claros (comunicación). 2. Respetar las opiniones del otro (respeto). 3. Dialogar sobre planes y riesgos (responsabilidad). 4. Cuidar la salud propia y del otro (autocuidado).",
+      "errores_comunes": "Confundir enamoramiento con amor duradero, no establecer límites personales, ignorar riesgos de salud sexual o permitir conductas de violencia en el noviazgo.",
+      "guia_emergencia": "Una relación sana se basa en el respeto, la comunicación honesta y la responsabilidad. Ante cualquier duda de sexualidad, prioriza siempre tu salud y seguridad personal."
+    },
+    {
+      "nombre": "Equidad de género",
+      "contenido_local": "La equidad de género implica reconocer que hombres y mujeres tienen los mismos derechos y oportunidades, sin dejarse limitar por roles o estereotipos tradicionales. Analizar estos roles permite construir identidades personales libres y relaciones más justas.",
+      "ejemplo_local": "1. Identifica qué actividades o conductas se esperan de ti por ser hombre o mujer (ej. 'los hombres no lloran' o 'las mujeres son más sensibles'). 2. Cuestiona si esas expectativas son reales o solo prejuicios. 3. Actúa basándote en tu propia identidad, no en el estereotipo.",
+      "errores_comunes": "Aceptar estereotipos de género como verdades absolutas, replicar conductas machistas o discriminatorias, y no reconocer que las etiquetas limitan el desarrollo personal.",
+      "guia_emergencia": "Equidad no significa que todos sean iguales, sino que todos tengan las mismas oportunidades. Cuestiona los estereotipos que limitan tu forma de ser."
+    }
+  ],
+  "questions": [
+    {
+      "pregunta": "¿Cuáles son los pasos básicos para tomar una decisión informada?",
+      "respuesta_local": "Definir el problema, buscar información, analizar alternativas, evaluar riesgos y ejecutar la decisión.",
+      "respuesta_ia": "El proceso de toma de decisiones incluye: 1. Definir el objetivo o problema. 2. Investigar y recabar información necesaria. 3. Identificar opciones alternativas. 4. Evaluar las consecuencias y riesgos de cada opción. 5. Seleccionar y ejecutar la decisión."
+    },
+    {
+      "pregunta": "¿Por qué es importante el proceso de toma de decisiones al elegir una especialidad técnica?",
+      "respuesta_local": "Porque permite alinear tus intereses y capacidades personales con una opción académica real, reduciendo la posibilidad de error.",
+      "respuesta_ia": "Es crucial porque la elección de la especialidad técnica impacta tu desarrollo académico y profesional. Un proceso estructurado ayuda a jerarquizar tus intereses personales y compararlos con la información profesiográfica de las carreras, asegurando que tu elección sea responsable y basada en datos, no en impulsos."
+    },
+    {
+      "pregunta": "¿Qué elementos caracterizan a una relación interpersonal sana?",
+      "respuesta_local": "Respeto mutuo, comunicación honesta y responsabilidad compartida.",
+      "respuesta_ia": "Una relación sana se caracteriza por la comunicación efectiva, donde se expresan necesidades y sentimientos; el respeto mutuo hacia la individualidad del otro; y la responsabilidad compartida o corresponsabilidad en la toma de decisiones y el trato cotidiano."
+    },
+    {
+      "pregunta": "¿Cómo influyen los estereotipos de género en el desarrollo personal?",
+      "respuesta_local": "Limitan la identidad al imponer conductas basadas en el sexo en lugar de en la personalidad propia.",
+      "respuesta_ia": "Los estereotipos de género imponen expectativas rígidas sobre cómo debe comportarse, pensar o sentir una persona basándose solo en su sexo. Esto limita la identidad personal al condicionar las aspiraciones y el desarrollo individual a normas sociales preestablecidas en lugar de a las capacidades y deseos auténticos de cada persona."
+    },
+    {
+      "pregunta": "¿Qué implica practicar el autocuidado en el ejercicio de la sexualidad?",
+      "respuesta_local": "Implica conocer los riesgos, prevenirlos activamente y asumir la responsabilidad de las decisiones propias.",
+      "respuesta_ia": "El autocuidado en la sexualidad implica informarse sobre los riesgos (infecciones, embarazos, violencia), adoptar medidas preventivas efectivas, cuestionar mitos, y asumir una postura crítica y responsable sobre las propias decisiones para proteger la salud física y emocional."
+    },
+    {
+      "pregunta": "¿Qué diferencia existe entre machismo y equidad de género?",
+      "respuesta_local": "El machismo impone dominación y estereotipos basados en el sexo; la equidad busca igualdad de derechos y oportunidades.",
+      "respuesta_ia": "El machismo es un conjunto de actitudes y conductas que imponen estereotipos de superioridad o dominación de un sexo sobre otro. La equidad de género, en contraste, es el principio de igualdad que garantiza que todas las personas tengan los mismos derechos, responsabilidades y oportunidades, independientemente de su género."
+    }
+  ],
+  "relations": [
+    {
+      "question_index": 0,
+      "topic_index": 0
+    },
+    {
+      "question_index": 1,
+      "topic_index": 0
+    },
+    {
+      "question_index": 2,
+      "topic_index": 1
+    },
+    {
+      "question_index": 3,
+      "topic_index": 2
+    },
+    {
+      "question_index": 4,
+      "topic_index": 1
+    },
+    {
+      "question_index": 5,
+      "topic_index": 2
+    }
+  ]
+}

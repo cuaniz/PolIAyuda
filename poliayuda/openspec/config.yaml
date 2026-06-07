@@ -1,0 +1,54 @@
+schema: spec-driven
+
+context: |
+  Stack: React Native (0.81.5) + Expo SDK 54 + TypeScript 5.9 + Expo Router 6
+  Architecture: File-based routing (Expo Router), React Context state, service-layer pattern
+  Database: expo-sqlite (local-first offline design), Azure Function backend for AI
+  AI integration: azure-func/ask for online answers with offline fallback
+  Style: React Native StyleSheet + themed components
+  Package manager: npm
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes
+    - Consider offline-first constraints for any data-flow changes
+  specs:
+    - Use Given/When/Then for scenarios
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY)
+  design:
+    - Include sequence diagrams for complex flows (especially online/offline sync)
+    - Document architecture decisions with rationale
+  tasks:
+    - Group by phase, use hierarchical numbering
+    - Keep tasks completable in one session
+  apply:
+    - Follow existing code patterns (service-layer, Context-based state)
+    - Use @/* path alias for imports
+    - Respect Expo Router file-based routing conventions
+    - Respect typedRoutes (app.json experiments)
+    - Do not remove newArchEnabled or reactCompiler from app.json
+    tdd: false
+    test_command: ""
+  verify:
+    test_command: ""
+    build_command: "npx expo export --platform web"
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas
+
+testing:
+  strict_tdd: false
+  test_runner: none
+  test_command: ""
+  linter_command: "npm run lint"
+  typecheck_command: ""
+  coverage_command: ""
+  layers:
+    unit: unavailable
+    integration: unavailable
+    e2e: unavailable
+  detected: "2026-05-24"
+  notes: |
+    No test runner, test scripts, or test files found in the project.
+    Linting available via eslint-config-expo.
+    No typecheck script; TypeScript strict mode is enabled via tsconfig.json.
